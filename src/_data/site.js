@@ -38,8 +38,8 @@ const site = {
     "Bytespider",
   ],
   categories: [
-    { name: "NHL Starting Goalies", slug: "nhl-starting-goalies", path: "/nhl/starting-goalies/", season: "October to June", inSeason: true, description: "Tonight's NHL starters, game by game, marked expected or confirmed with the team or reporter source." },
-    { name: "NBA Injury Status", slug: "nba-injury-status", path: "/nba/injury-status/", season: "October to June", inSeason: true, description: "Who is in, out or questionable tonight, from official team and league reports." },
+    { name: "NHL Starting Goalies", slug: "nhl-starting-goalies", path: "/nhl/starting-goalies/", season: "October to June", inSeason: true, description: "NHL starters, game by game, marked expected or confirmed with the team or reporter source." },
+    { name: "NBA Injury Status", slug: "nba-injury-status", path: "/nba/injury-status/", season: "October to June", inSeason: true, description: "Who is in, out or questionable, from official team and league reports." },
     { name: "Premier League Lineups", slug: "epl-lineups", path: "/soccer/premier-league-lineups/", season: "August to May", inSeason: true, description: "Confirmed Premier League starting elevens, published when clubs release them." },
     { name: "NFL Starting QBs", slug: "nfl-starting-qbs", path: "/nfl/starting-qbs/", season: "September to February", inSeason: true, description: "Quarterback starts, benchings and injuries. News only, no fantasy advice." },
     { name: "MLB Probable Pitchers", slug: "mlb-probable-pitchers", path: "/mlb/probable-pitchers/", season: "March to October", inSeason: false, description: "Probable starting pitchers for every game, from club announcements." },

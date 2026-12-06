@@ -7,7 +7,12 @@ layout: layouts/base.njk
       <a href="{{ (category | categoryPath) | url }}">{{ category }}</a>
       <time datetime="{{ page.date | isoDate }}">{{ page.date | displayDate }}</time>
     </p>
-    <h1>{{ title }}</h1>
+    {% set h1Live = title | liveDocument(liveUntil or page.date) %}
+    {% set docLive = (seoTitle or title) | liveDocument(liveUntil or page.date) %}
+    {% if h1Live.liveUntil or docLive.liveUntil %}
+    <p class="board-archive-notice" data-archive-banner data-live-until="{{ h1Live.liveUntil or docLive.liveUntil }}" data-archive-title="{{ ((docLive.liveUntil and docLive.archiveTitle) or h1Live.archiveH1) | escape }}"{% if not h1Live.expired and not docLive.expired %} hidden{% endif %}><strong>Archive.</strong> This report is for {{ h1Live.liveLabel or docLive.liveLabel }}. It is not a slate for today.</p>
+    {% endif %}
+    <h1{% if h1Live.liveUntil %} data-live-until="{{ h1Live.liveUntil }}" data-archive-h1="{{ h1Live.archiveH1 | escape }}"{% endif %}>{{ h1Live.h1 }}</h1>
     <p class="byline">By <a href="{{ '/about/' | url }}">{{ author or site.author }}</a></p>
     {% if label == "analysis" %}
     <p class="piece-label">Analysis</p>
@@ -122,7 +127,7 @@ layout: layouts/base.njk
   <ul class="desk-links">
     <li><a href="{{ (category | categoryPath) | url }}">{{ category }} desk</a></li>
     {% if category == "NHL Starting Goalies" %}
-    <li><a href="{{ '/nhl/starting-goalies/' | url }}">Tonight's starting goalies</a></li>
+    <li>{% include "partials/goalie-hub-link.njk" %}</li>
     {% set stamp = page.date | dayStamp %}
     {% for night in nhlNights %}
     {% if night.date == stamp %}

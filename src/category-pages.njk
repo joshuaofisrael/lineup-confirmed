@@ -9,9 +9,11 @@ layout: layouts/section.njk
 ---
 {% if desk.slug == "nhl-starting-goalies" and nhlTonight.isCurrent %}
 {% set currentHeading = "Tonight's starters" %}
+{% set expireDocumentTitle = nhlTonight.hubArchiveTitle %}
+{% set expireIndex = true %}
 {% include "partials/tonight-board.njk" %}
 {% elif desk.slug == "nhl-starting-goalies" %}
-<p class="board-stale-notice"><strong>Awaiting today's update.</strong> The board below the latest stories is previous-day information for {{ nhlTonight.night.label }}, not tonight's games. <a href="{{ ('/nhl/starting-goalies/' ~ nhlTonight.night.date ~ '/') | url }}">Dated archive for {{ nhlTonight.night.label }}</a>.</p>
+<p class="board-archive-notice"><strong>Archive.</strong> No board has been published after {{ nhlTonight.night.label }}. Last checked {{ nhlTonight.night.updated | displayDate }}. The names further down are that night's board, with the sources saved then. <a href="{{ ('/nhl/starting-goalies/' ~ nhlTonight.night.date ~ '/') | url }}">Open the {{ nhlTonight.night.label }} board</a>.</p>
 {% elif not desk.inSeason %}
 <p>This section is between seasons ({{ desk.season }}). Coverage resumes with spring training and Opening Day news.</p>
 {% else %}
@@ -25,8 +27,10 @@ layout: layouts/section.njk
 {% include "partials/story-list.njk" %}
 {% if desk.slug == "nhl-starting-goalies" %}
 {% if not nhlTonight.isCurrent %}
-<h2>Previous board</h2>
+<h2>Last board on file</h2>
 {% set currentHeading = "Tonight's starters" %}
+{% set expireDocumentTitle = nhlTonight.hubArchiveTitle %}
+{% set expireIndex = true %}
 {% include "partials/tonight-board.njk" %}
 {% endif %}
 <h2>Daily archive</h2>

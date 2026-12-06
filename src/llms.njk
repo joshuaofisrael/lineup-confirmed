@@ -43,7 +43,7 @@ Search and AI crawlers may read this site. Published articles list public source
 
 {% if collections.publishedPosts.length %}
 {% for post in collections.publishedPosts %}
-- [{{ post.data.title | safe }}]({{ post.url | absoluteUrl }}): {{ post.data.summary | safe }}
+- [{{ post | liveHeadline | safe }}]({{ post.url | absoluteUrl }}): {{ post.data.summary | safe }}
 {% endfor %}
 {% else %}
 No article has been published yet.
