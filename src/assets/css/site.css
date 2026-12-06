@@ -376,6 +376,16 @@ main:focus { outline: none; }
   margin: 0 0 1rem;
 }
 
+.board-archive-notice,
+.board-stale-notice {
+  background: var(--banner);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 0.85rem 1rem;
+  font-family: var(--sans);
+  margin: 0 0 1rem;
+}
+
 .article-head,
 .page-head { max-width: 42rem; margin-bottom: 1.25rem; }
 

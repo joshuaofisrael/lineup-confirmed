@@ -6,6 +6,9 @@ permalink: /about/
 ---
 <p class="brand-line">{{ site.brandLine }}</p>
 <p>We answer one game-day question across the sports calendar: who is starting today? Right now that means NHL starting goalies every game night, with NBA injury status, Premier League lineups and NFL starting quarterback news alongside. MLB probable pitchers and closers return with spring training.</p>
+{% if not nhlTonight.isCurrent %}
+<p>The NHL starting goalie board is an archive. The last night on file is {{ nhlTonight.night.label }}. It is not a slate for today.</p>
+{% endif %}
 <h2>How we label starters</h2>
 <ul>
 <li><strong>Confirmed:</strong> a team, league or on-site beat reporter has said the player starts.</li>

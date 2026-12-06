@@ -70,3 +70,21 @@ test("NewsArticle publisher is the brand and breadcrumbs escape text", () => {
   assert.match(html, /&lt;script&gt;/);
   assert.doesNotMatch(html, /<script>/);
 });
+
+test("expired tonight headlines drop the live claim", () => {
+  const graph = buildGraph(
+    {
+      kind: "article",
+      title: "Hellebuyck Starting Tonight: Devils Debut",
+      summary: "A dek.",
+      category: "NHL Starting Goalies",
+      page: { url: "/articles/example/", date: new Date("2020-01-02T00:00:00Z") },
+    },
+    site,
+  );
+  const article = graph["@graph"].find((node) => node["@type"] === "NewsArticle");
+  const crumbs = graph["@graph"].find((node) => node["@type"] === "BreadcrumbList");
+  assert.equal(article.headline, "Archive: Hellebuyck Starting: Devils Debut");
+  assert.doesNotMatch(article.headline, /tonight/i);
+  assert.equal(crumbs.itemListElement.at(-1).name, article.headline);
+});

@@ -1,3 +1,8 @@
+{% if kind == "article" %}
+{% set docLive = (seoTitle or title) | liveDocument(liveUntil or page.date) %}
+{% else %}
+{% set docLive = (seoTitle or title) | liveDocument("") %}
+{% endif %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,6 +20,7 @@
     </div>
   </main>
   {% include "partials/footer.njk" %}
+  <script src="{{ '/assets/js/board-date.js' | url }}" defer></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflareAnalyticsToken }}"}'></script>
 </body>
 </html>

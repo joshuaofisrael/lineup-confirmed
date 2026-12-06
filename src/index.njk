@@ -1,7 +1,5 @@
 ---
 layout: layouts/base.njk
-title: "Who's Starting Today: NHL Starting Goalies Tonight, Injuries and Lineups"
-summary: "Tonight's NHL starting goalies, NBA injury status and Premier League lineups, each marked expected or confirmed with a linked source. Updated daily."
 kind: home
 permalink: /
 ---
@@ -13,12 +11,13 @@ permalink: /
 {% if nhlTonight.isCurrent %}
 <section class="tonight">
   {% set currentHeading = "NHL starting goalies tonight" %}
+  {% set expireDocumentTitle = nhlTonight.homeArchiveTitle %}
   {% include "partials/tonight-board.njk" %}
   <p><a href="{{ '/nhl/starting-goalies/' | url }}">Full NHL starting goalies page and archive</a></p>
 </section>
 {% else %}
-<section class="tonight" aria-label="NHL board status">
-  <p class="board-stale-notice"><strong>Awaiting today's NHL update.</strong> The starting-goalies board was last updated {{ nhlTonight.night.label }}. The latest stories are below. <a href="{{ '/nhl/starting-goalies/' | url }}">NHL starting goalies desk and archive</a>.</p>
+<section class="tonight" aria-label="NHL board archive">
+  <p class="board-archive-notice">The NHL starting goalie board is an archive. The last night on file is <a href="{{ ('/nhl/starting-goalies/' ~ nhlTonight.night.date ~ '/') | url }}">{{ nhlTonight.night.label }}</a>. It is not a slate for today. <a href="{{ '/nhl/starting-goalies/' | url }}">Starting goalie archive</a>.</p>
 </section>
 {% endif %}
 <div class="home-grid">
