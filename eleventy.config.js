@@ -37,6 +37,8 @@ function pageContext(bound) {
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy({ CNAME: "CNAME" });
+  // Cloudflare Pages reads _redirects from the build output and returns each rule as an HTTP redirect.
+  eleventyConfig.addPassthroughCopy({ _redirects: "_redirects" });
   eleventyConfig.addWatchTarget("src/assets");
 
   eleventyConfig.addFilter("displayDate", formatDisplayDate);
