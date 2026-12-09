@@ -3,7 +3,7 @@ seoTitle: Newcastle vs Arsenal team news and injuries, Premier League 21 Nov
 title: 'Newcastle vs Arsenal team news: Saka still out, a Zubimendi hamstring scare
   and Joelinton set to miss St James'' Park'
 date: '2026-11-19T14:10:00.000Z'
-updatedAt: '2026-11-19T14:10:00.000Z'
+updatedAt: '2026-12-09'
 category: Premier League Lineups
 summary: Kick-off is 5:30pm UK time (12:30pm ET) on Saturday 21 November. Bukayo Saka
   is expected out until December, Max Dowman serves the last game of his ban and Martin
@@ -56,3 +56,13 @@ For a reminder of how Arsenal lined up the last time they rotated, see our [Arse
 ## What to watch for
 
 The biggest call is in Arsenal's midfield. If Zubimendi is not fit, Arsenal would be without him as well as Saka. For Newcastle, the return of Ramsey gives them an extra option while Joelinton is out.
+
+## Sort the absences before the press conferences
+
+This note is early on purpose. Newcastle host Arsenal at St James' Park on Saturday 21 November, the first Premier League match for both clubs after the international break, and the copy was compiled before Thursday's and Friday's press conferences. Kick-off is 5:30pm UK time (12:30pm ET) on Sky Sports, taken from the Premier League's November fixture list. Confirmed lineups are a later job. They are not in this page yet.
+
+Arsenal's three names are not the same kind of absence. Bukayo Saka's quad is the long one. Fantasy Football Scout's early Gameweek 11 round-up has him staying out until December. Max Dowman is not described as injured here. He is serving the third game of a three-match ban, so Saturday is the end of a suspension, not a fitness test. Martin Zubimendi is the fresh worry. He came off in Spain's Nations League defeat by England on Sunday, seemingly clutching his hamstring, and that round-up had no update on the extent. The midfield call in the piece follows from that gap. If Zubimendi is not fit, Arsenal would be without him and without Saka together. The page does not invent a replacement, because nobody in the cited round-up named one.
+
+Newcastle's Monday session splits the same way. Joelinton's hamstring still looked like a miss, and he was absent from that training. Ewen Jaouen is also expected out with a hamstring. Nico Gonzalez and Joe Willock missed the session too, but only because of illness, which is a different note from Joelinton's hamstring and Jaouen's. Jacob Ramsey is the player coming back. His one-match suspension is served, which gives Newcastle an extra option while Joelinton is out. That is the contrast the piece actually draws. It is not a full Newcastle XI.
+
+The Slavia Prague lineup linked above is a confirmed Arsenal side from a rotation. This St James' Park note is not that document. [Premier League team sheets have their own publication window](/articles/premier-league-team-sheet-when-lineups-can-be-published/), and [reading a confirmed football lineup](/articles/how-to-read-a-confirmed-football-lineup/) is a different task from reading an early injury round-up. Until those sheets exist, the unsettled items are Zubimendi's hamstring, whether Gonzalez and Willock clear the illness, and who actually starts.

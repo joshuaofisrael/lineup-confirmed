@@ -2,10 +2,16 @@
 seoTitle: "NHL Starting Goalies Monday, Oct. 26, 2026: Confirmed & Expected"
 title: "NHL Starting Goalies Monday, Oct. 26, 2026: Kings-Rangers, Leafs-Flames, Red Wings-Oilers"
 date: 2026-10-25
-updatedAt: 2026-10-26
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "Monday evening update: James Reimer, Sergei Bobrovsky, Devin Cooley, Michal Postava and Tristan Jarry are confirmed, and Darcy Kuemper is expected for the Kings."
 tags: [Kings, Rangers, Maple Leafs, Flames, Red Wings, Oilers, Monday slate]
+hero:
+  src: empty-crease-morning-skate
+  alt: "Empty hockey rink at ice level with a red-framed goal and a light blue crease, no players, logos or text"
+  caption: "AI-generated image"
+  width: 1200
+  height: 675
 sources:
   - title: "NHL schedule, October 26, 2026"
     url: https://www.nhl.com/schedule/2026-10-26
@@ -81,3 +87,13 @@ Monday, Oct. 26 brings three games on the [NHL schedule](https://www.nhl.com/sch
 **Monday morning update:** still no starters named for any of the six teams. The Rangers signed James Reimer on Sunday ([our story](/articles/rangers-james-reimer-signs-garand-workload-kings-oct-26-2026/)), and the Oilers are without Devon Levi, who is on injured reserve ([our story](/articles/oilers-goalies-without-devon-levi-vs-red-wings-oct-26-2026/)). Devin Cooley has started three straight Flames wins ([our story](/articles/flames-devin-cooley-three-straight-wins-maple-leafs-oct-26-2026/)).
 
 Teams usually confirm starters after the morning skate on game day. For Sunday's games, see [tonight's NHL starting goalies](/articles/nhl-starting-goalies-tonight-oct-25-2026/). Nothing here is betting advice.
+
+## Read the evening update first, then the Sunday preview under it
+
+The top of this page is a Monday evening list, and it does not match the paragraphs underneath. That is intentional. The evening update says five of the six starters are confirmed, and it tells you the original preview from before the announcements is what follows. If you only read the game sections, you will think every crease is still open. Those sections were written when no team had named a starter, as of Sunday afternoon, with Saturday's box scores as the only guide.
+
+Here is the later state, using only the names in the update. James Reimer is confirmed for the Rangers, a first start for New York the day after he signed, with Dylan Garand as the backup. Sergei Bobrovsky is confirmed for Toronto. Devin Cooley is confirmed for Calgary, and the update calls it a fourth straight start. Michal Postava is confirmed for Detroit, named by Todd McLellan for a first NHL start. Tristan Jarry is confirmed for Edmonton by the team's own post. Darcy Kuemper is the one who stays expected. LA Kings Insider says to look for him back in net, and this page says it has not seen a team announcement. Expected is the right word until that announcement exists.
+
+The Sunday material still explains why Monday morning was quiet. All six clubs played Saturday, so nobody is on the second night of a back-to-back. Anton Forsberg, Garand, Anthony Stolarz, Cooley, John Gibson and Jarry are the Saturday starters in the box scores, with the save lines attached in those sections. The Monday morning note then adds three roster facts that were true before the evening confirmations: the Rangers had signed Reimer, Devon Levi was on injured reserve for Edmonton, and Cooley had started three straight Flames wins. Those facts set up the later names. They do not, by themselves, prove who dressed.
+
+Three games, six creases, one of them still short of a team announcement. [A starter moves to confirmed only when the reporting standard on this site is met](/articles/how-nhl-starting-goalies-get-confirmed/). Kuemper is the crease that standard has not cleared in this file.

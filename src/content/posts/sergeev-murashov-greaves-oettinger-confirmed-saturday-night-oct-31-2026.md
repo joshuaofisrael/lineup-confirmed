@@ -2,7 +2,7 @@
 seoTitle: "Saturday Night NHL Goalies: Sergeev, Murashov, Greaves, Oettinger Start"
 title: "Arsenii Sergeev Gets His Second NHL Start in Colorado, and Murashov, Greaves, Oettinger, Blackwood and Stolarz Are Set for Saturday Night"
 date: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "Flames coach Ryan Huska says Arsenii Sergeev starts at Colorado on the second night of a back-to-back. NHL.com says Sergei Murashov starts for Pittsburgh at Montreal, Rick Bowness has named Jet Greaves for Columbus at Dallas, and reporters say Jake Oettinger, Mackenzie Blackwood and Anthony Stolarz are in net."
 tags: [Flames, Arsenii Sergeev, Avalanche, Mackenzie Blackwood, Penguins, Sergei Murashov, Blue Jackets, Jet Greaves, Stars, Jake Oettinger, Maple Leafs, Anthony Stolarz, Canucks]
@@ -83,3 +83,11 @@ Seven of Saturday night's eight starters are now named. Only Vancouver's is stil
 **Canucks: Leevi Merilainen, expected.** He is still only a projection: [NHL.com lists him first](https://www.nhl.com/news/toronto-maple-leafs-vancouver-canucks-game-preview-october-31-2026), with Kevin Lankinen second, and we had not seen a team or reporter confirmation at our 5:15 p.m. ET check.
 
 Every game is on the [Oct. 31 board](/nhl/starting-goalies/2026-10-31/), along with the afternoon results in our [afternoon recap](/articles/saturday-afternoon-goalies-dipietro-annunen-jarry-shutout-oct-31-2026/). Nothing here is betting advice.
+
+## Seven Saturday night starters are named. Vancouver is the holdout
+
+By the 5:15 p.m. ET check, seven of the eight goalies in Saturday night's four games had a name attached, and the sources are not all the same kind. Calgary had no morning skate in Denver. Ryan Huska still said the one lineup change would be in goal, and Arsenii Sergeev would make his second NHL start. Chris Wahl and Derek Wills both posted it. Wahl's note on the first start is specific: April 16, 27 saves, a 3-1 win over Los Angeles. The schedule context is a second night. Dustin Wolf made 20 saves in Friday's 6-2 win against Seattle, and Devin Cooley (lower body) is week to week. Sergeev is confirmed without a skate. Mackenzie Blackwood is confirmed on the other side by Jesse Montano, and NHL.com's projection had already listed him ahead of Scott Wedgewood. The reporter's sentence is what moves Blackwood to confirmed in this file. The projection alone would not have.
+
+The 7 p.m. ET and 8 p.m. ET games come from a status report and from morning-skate posts. Sergei Murashov gets his first Pittsburgh start in five games, with Arturs Silovs listed second. Silovs had started Thursday's 4-3 overtime loss to Utah. Montreal's Jacob Fowler was already confirmed earlier in the day, and Samuel Montembeault is day to day. Jet Greaves is Rick Bowness's call, relayed by Owen Newkirk. Beside that, Ivan Provorov is only expected to make his season debut, which is a softer word than the one on Greaves. Jake Oettinger is in two posts after the Dallas morning skate, from Bruce LeVine and from Mike Heika. Anthony Stolarz is Jeff Paterson's report for Toronto, lining up with an NHL.com list that already had him ahead of Sergei Bobrovsky.
+
+Leevi Merilainen is the one who does not clear that bar. NHL.com lists him first for Vancouver, Kevin Lankinen second, and this page had not seen a team or reporter confirmation at 5:15. Expected stays expected. [Some of these names came out of a morning skate, and Sergeev's came with no skate at all](/articles/nhl-morning-skate-explained-starting-goalie/). The afternoon results live in the other recap. This file is the night, and it still has one open crease.

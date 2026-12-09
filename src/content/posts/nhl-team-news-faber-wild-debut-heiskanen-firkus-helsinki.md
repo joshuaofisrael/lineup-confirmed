@@ -4,7 +4,7 @@ seoTitle: 'NHL team news 14 Nov: Faber return, Heiskanen out, Kreider injury, Fi
 title: 'NHL team news Saturday: Faber could debut for the Wild, Heiskanen out for
   Dallas, Firkus may debut in Helsinki'
 date: '2026-11-14T13:45:00.000Z'
-updatedAt: '2026-11-14T13:45:00.000Z'
+updatedAt: '2026-12-09'
 category: NHL Starting Goalies
 summary: Brock Faber could play his first game since a skull fracture in Boston, Miro
   Heiskanen sits again for the Stars, and Seattle may hand Jagger Firkus his NHL debut
@@ -59,3 +59,13 @@ Seattle may give forward Jagger Firkus his NHL debut against the Carolina Hurric
 - **Devils:** Johnathan Kovacevic was placed on injured reserve with an ankle injury, and defenseman Anton Silayev was recalled from Utica.
 
 Starting goalies are usually confirmed at morning skate. Check back closer to puck drop.
+
+## Saturday's questions are debuts, absences, and one recall each
+
+Friday's status report, plus the Hockey.com and CBS Sports notes, leaves several Saturday lineup questions in different states of certainty. Brock Faber could make his season debut for Minnesota against Boston. John Hynes said it is not guaranteed. If Faber does not play Saturday, Hynes expects him back soon after. The injury history in this page is specific. Faber has not played since a skull fracture in a preseason game on 25 September, and he had surgery two days later. CBS Sports, citing The Athletic, says Faber has told the Wild he is ready. A player saying he is ready, and a coach saying the debut is not guaranteed, can both be true on Friday. Neither sentence is a Saturday lineup card.
+
+Miro Heiskanen is further along toward a no. He will not return against Buffalo on Saturday at 8 p.m. ET, and he could play Sunday. He has missed three straight with an upper-body injury. That is a one-game absence with a next-day opening, not a season debut. Lian Bichsel is the longer Dallas absence in the same section. Glen Gulutzan said the defenseman will be out a couple of weeks with a lower-body injury. "A couple of weeks" is the phrase in the report. It is not a return date.
+
+Seattle's item is a possible first NHL game, not a confirmed one. Jagger Firkus, 22, might debut against Carolina at the Global Series in Helsinki at 1 p.m. ET. The stat line attached to him is 12 points in 12 AHL games for Coachella Valley. "May" is the verb in the page. Chris Kreider's note is thinner. He appeared to injure his left leg in Montreal's 5-2 win over Boston on Thursday, did not return, and there was no update after the game. Montreal hosts Colorado on Saturday with that blank still blank.
+
+The recall lines are actual transactions. Dylan DeMelo is on injured reserve and week to week. Henry Thrun was recalled and will play against Chicago. Isak Rosen is out. Johnathan Kovacevic is on injured reserve with an ankle injury, and Anton Silayev was recalled from Utica. "Will play" for Thrun is stronger than "could" for Faber or Firkus. [Morning skate is still where starting goalies usually get confirmed](/articles/nhl-morning-skate-explained-starting-goalie/) on a Saturday like this, and [injured reserve is the roster tag](/articles/nhl-injured-reserve/) behind the DeMelo and Kovacevic moves, not a description of every absence above.

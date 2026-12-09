@@ -2,7 +2,7 @@
 seoTitle: "Wild's 1,000th regular-season win: 4-1 over the Sharks"
 title: "Wild's 1,000th regular-season win was a 4-1 over the Sharks"
 date: '2026-11-07'
-updatedAt: '2026-11-20'
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "The Wild beat the Sharks 4-1 on Nov. 6 for their 1,000th regular-season win, in 1,995 games. Wallstedt stopped 23 shots."
 tags:
@@ -53,3 +53,13 @@ The league's X account posted that night:
 That post is what this page cited on Nov. 7. The recap's note is narrower: 1,000 regular-season wins, in 1,995 games. This page now leads with the recap. It does not treat the two phrases as the same count.
 
 The recap is a game story, not a lineup sheet for Minnesota's next game. Who starts the next night is a separate fact, and it stays on the [starting goalies board](/nhl/starting-goalies/) until a team, the league, or a reporter at the rink says so. Nothing here is betting advice.
+
+## Two phrases for one night, and a goalie the recap actually names
+
+The update on this page exists because the league's own channels did not use the same words. The X post that night said the Wild picked up their 1,000th win all time. The [NHL.com recap](https://www.nhl.com/news/san-jose-sharks-minnesota-wild-game-recap-november-6-2026) calls it the franchise's 1,000th regular season win, in 1,995 games, and says that was the fastest any franchise had reached that regular season mark. Those two figures were checked against the recap on Nov. 20. The page now leads with the recap and refuses to treat "all time" and "regular season" as the same count. That refusal is the judgment. A social post can be the reason a story ran. It does not outrank the game story when the game story is narrower and specific. Keeping both phrases visible is how a correction should look. Deleting the X wording would make the archive look as if the desk had always had the recap's distinction.
+
+The goalie fact is simpler, and it is separate from the milestone wording. Wallstedt made 23 saves. Askarov made 25 for San Jose. On this desk a start is confirmed when the league recap says the goalie played, which is the standard in the [confirmation guide](/articles/how-nhl-starting-goalies-get-confirmed/). This recap does that for both. The confirmation is about Nov. 6. It is not about the next night.
+
+The scoring order is what makes the 23 saves a game rather than a plaque. Kaprizov opened it on a two man advantage in the first, his league leading 16th goal, off a cross ice pass from Hughes. Celebrini tied it in the second, redirecting Orlov's shot. Shabanov put Minnesota back in front on another power play, tapping in a pass from Kaprizov. Hughes made it a two goal lead in the third. Bogosian made it the final margin, his first goal of the season. Kaprizov finished with a goal and three assists. Hughes had a goal and two assists. A later desk story covers Guerin's comment that the Wild could keep Hughes past the trade deadline without an extension. That is a roster future. It is not a description of this win beyond the points Hughes had in it.
+
+Minnesota's record around the night, three wins in a row and the longer unbeaten stretch the recap lists, and San Jose's record, are team context. They do not name a starter for the following game. The recap is a game story, not a lineup sheet for the next one. Who starts next stays on the [starting goalie board](/nhl/starting-goalies/) until a team, the league, or a reporter at the rink says so. Wallstedt's 23 saves confirm the milestone game. They do not travel.

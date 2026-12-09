@@ -3,7 +3,7 @@ seoTitle: France vs Türkiye team news and predicted lineups, Nations League 15 
 title: 'France vs Türkiye team news: Mbappé available, Upamecano out, and predicted
   lineups in Bordeaux'
 date: '2026-11-15T13:55:00.000Z'
-updatedAt: '2026-11-15T13:55:00.000Z'
+updatedAt: 2026-12-09
 category: Premier League Lineups
 summary: Zidane says Mbappé can return after missing the 3-1 defeat to Italy. Upamecano
   has left the squad for personal reasons, and already-relegated Türkiye are without
@@ -52,3 +52,13 @@ Türkiye are bottom of Group A1 with no points from five games and were relegate
 **Predicted Türkiye XI (Yahoo Sports):** Çakır; Aydın, Bardakcı, Demiral, Kadıoğlu; Yüksek, Kökçü; Akgün, Güler, Yılmaz; Ünal.
 
 These are predicted teams. Official lineups are usually confirmed about an hour before kick-off.
+
+## Available is not a position, and a prediction is not a sheet
+
+Zidane's Saturday comment does one job cleanly and refuses a second. Mbappé can return after missing the defeat to Italy with a minor muscular problem. That is availability. Zidane would not say whether he plays centrally or wide. The captain being fit enough to be chosen is the news Managing Madrid is carrying. The role is still the coach's, and the predicted XI below picks a role anyway. L'Équipe, via Get French Football News, lists Maignan, then Diouf, Konaté, Jacquet and Kumbedi, then Zaïre-Emery, Camavinga and Cherki, then Barcola, Mbappé and Olise. That is a newspaper team. It is not the team Zidane confirmed. He confirmed a body, not a diagram.
+
+Upamecano's withdrawal is the defensive fact that is actually done. He has left the squad for personal reasons. Konaté is expected to replace him, which is an expectation, and Kumbedi could start at right back, which is a could. Expected and could are the words the preview uses because the coach has not published the back line. The defeat in Milan was Zidane's first as France coach. That is context for the last group game, at the Matmut Atlantique in Bordeaux on Sunday 15 November. It is not a reason, by itself, to assume he copies the predicted shape to fix anything. The page does not have that quote.
+
+Türkiye's side is more settled in the table than in the XI, and those are different kinds of settled. They are bottom of Group A1 with no points from five games, relegated to League B after the home defeat to Belgium, their first match under Sergen Yalçın. Ozan Kabak is suspended. Merih Demiral is likely to come in. Hakan Çalhanoğlu and Arda Güler are expected to start. Yahoo's predicted XI fills in the rest, from Çakır through to Ünal. "Likely" and "expected" are the honest words. The list that follows them is a projection. A side already relegated can still name a different winger an hour before kickoff, and nothing in the preview says Yalçın has locked the names.
+
+Official lineups usually arrive about an hour before kickoff. That window, and how to read the list once it exists without inventing a formation the order does not prove, is what the [lineup guide](/articles/how-to-read-a-confirmed-football-lineup/) is for. Until then the firm items are Mbappé's availability, Upamecano's absence, Kabak's suspension, and a pair of predicted teams that have already chosen answers the coaches have not given.

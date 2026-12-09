@@ -3,7 +3,7 @@ seoTitle: Ireland vs Kosovo team news and squad, Nations League 17 Nov
 title: 'Republic of Ireland vs Kosovo team news: Collins out, Dunne in as Hallgrimsson
   needs a win'
 date: '2026-11-17T14:20:00.000Z'
-updatedAt: '2026-11-17T14:20:00.000Z'
+updatedAt: 2026-12-09
 category: Premier League Lineups
 summary: Kick-off at the Aviva Stadium is 7:45pm Irish time (2:45pm ET). Captain Nathan
   Collins has returned to Brentford after picking up a knee injury in Linz, and Jimmy
@@ -54,3 +54,13 @@ Kosovo won the reverse fixture 1-0 earlier this year, the only previous meeting 
 ## Confirmed lineups
 
 Official teams are usually announced about an hour before kick-off. We will update this page when they are confirmed.
+
+## The squad changed. The back four did not get named.
+
+Hallgrimsson's equation is the part of this preview that does not need a lineup to be sharp. A win guarantees second place, a play off for promotion to League A, and a place in Pot 2 for the Euro 2028 qualifying draw in Belfast on 6 December. He said a draw will do nothing for them. That is the coach ranking the results in public. Kickoff is 7:45pm Irish time at the Aviva, on RTE 2 and RTE Player. The table pressure is real. It still does not tell you who replaces the captain.
+
+Collins is the absence that is done. He has gone back to Brentford for assessment and rehabilitation after the defeat in Austria. RTE calls it a knee injury. The FAI does not, in the lines this page uses, add a timeline beyond that return to his club. So the knee is RTE's description, and the destination is the FAI's. Both can be cited. Neither is a return date for the next window. Jimmy Dunne of QPR takes Collins's place in the matchday squad of 23. "Takes his place in the squad" is the phrase to keep intact. It is not "starts at centre back." Hallgrimsson chose not to use Seamus Coleman in a playing capacity, which removes one experienced option from the playing pool without naming the replacement pair. James Abankwah, who had cramp late in Linz, has fully recovered. Recovered means he can be picked. It does not mean he inherited the armband or the spot.
+
+The eight defenders on the FAI list are the actual menu: O'Shea, Egan, Kitching, Dunne, O'Brien, Abankwah, Manning, Scales. Neither the FAI nor RTE gives a confirmed XI, so the back line is the selection question, exactly as the page says. Up front, Troy Parrott's 10 goals in his last eight competitive internationals are the FAI's figure for why the attack is not the mystery. A scoring run can be true while the defence is the unresolved part. Kosovo won the only previous meeting, earlier this year, and their last three matches have all been draws. Neither preview lists Kosovo absentees. An opponent with no published absences is not an opponent with a clean bill of health. It is an opponent this page cannot audit.
+
+Official teams usually arrive about an hour before kickoff. The [lineup guide](/articles/how-to-read-a-confirmed-football-lineup/) is how to read that list once it exists. Until then the judgment is to bank Collins's exit, bank Dunne's place in the squad of 23, and refuse to draw the back four from a list of eight. A draw doing nothing is the coach's line on the result. It is not a line on the shape.

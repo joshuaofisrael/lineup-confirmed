@@ -3,7 +3,7 @@ seoTitle: 'Arsenal team news vs Newcastle: Zubimendi out, Saliba available, 21 N
 title: Arsenal lose Zubimendi for “a few weeks” before Newcastle, but Saliba is back
   and ready
 date: '2026-11-20T15:00:00.000Z'
-updatedAt: '2026-11-20T15:00:00.000Z'
+updatedAt: 2026-12-09
 category: Premier League Lineups
 summary: Mikel Arteta says Martin Zubimendi is out for a few weeks with a hamstring
   injury picked up for Spain, and Bukayo Saka is about halfway through an eight-week
@@ -63,3 +63,13 @@ Zubimendi has been the base of Arsenal's midfield, so Arteta has to rethink the 
 Arteta expects a hard game against Newcastle's new manager. BBC Sport quotes him naming Matthias Jaissle and saying Bruno Guimaraes "knows the side really well". Our [Thursday preview](/articles/newcastle-vs-arsenal-team-news-saka-out-zubimendi-doubt-joelinton/) has the early Newcastle injury list.
 
 We will publish the confirmed lineups when the teams are announced, about an hour before kick-off.
+
+## Friday's answers, sorted by how firm they are
+
+The useful split in Arteta's Friday answers is between a name that is out and a name that is only available. Zubimendi is the first kind. Romano's post and the Arsenal.com transcript carry the same picture: a slight hamstring, an MRI that found an injury after he came off in Spain's defeat by England, and a few weeks out. He was not too concerned after the game. The scan changed the plan. Saka belongs in that same bucket, on a longer clock. Arteta put the muscle injury at about eight weeks, with four of them already gone, and [BBC Sport](https://www.bbc.co.uk/sport/football/articles/cwg7l0vx20yxo) calls it a quadriceps injury. Those two absences are the ones you can take into Saturday without waiting on a team sheet.
+
+Saliba is the other kind of sentence. Asked if he is available for selection, Arteta said yes, in the club's full transcript. Available is not a promise he plays the full match. He also said Saliba is ready, in good condition, and that the staff want to ramp up his minutes. That last phrase is the caution. A centre back who is selectable can still be managed. The page does not invent a minute limit, because Arteta did not give one.
+
+Gabriel's note is thinner than either of those. He is back from Brazil duty in Singapore and, in Arteta's words, in good condition. The club adds that there are no other specific injury concerns. That sentence clears a list. It does not name the midfielder who stands in front of the defence now that Zubimendi is gone. Arteta did not say who replaces him, and the lineup section above refuses the guess. The [Thursday preview](/articles/newcastle-vs-arsenal-team-news-saka-out-zubimendi-doubt-joelinton/) still holds the earlier Newcastle injury list. This update closes the Zubimendi doubt on Arsenal's side. It does not rewrite Newcastle.
+
+Arteta expects a hard game against Newcastle's new manager. BBC Sport quotes him naming Matthias Jaissle and saying Bruno Guimaraes knows the side really well. That is a scouting sentence, not a formation. Kickoff stays 5:30pm UK on Saturday at St James' Park. Clubs publish the confirmed XI close to kickoff, which is the clock the [team sheet guide](/articles/premier-league-team-sheet-when-lineups-can-be-published/) is written to explain. Until that sheet exists, the honest read is two Arsenal absences you can bank, a centre back who can be chosen, and a midfield shape that Friday did not settle.

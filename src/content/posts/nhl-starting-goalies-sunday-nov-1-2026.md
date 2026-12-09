@@ -2,7 +2,7 @@
 seoTitle: "NHL Starting Goalies Sunday, Nov. 1, 2026: Five-Game Slate"
 title: "NHL Starting Goalies for Sunday, Nov. 1: Oilers and Senators on Back-to-Backs, and Korpisalo Back at Rangers Practice"
 date: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "Five games on Sunday, Nov. 1, starting with Jets at Hurricanes at 1 p.m. ET. No starters are named yet. Edmonton and Ottawa play on consecutive days, and Joonas Korpisalo practiced with the Rangers for the first time this regular season."
 tags: [Jets, Hurricanes, Wild, Capitals, Mammoth, Flyers, Oilers, Rangers, Senators, Ducks, Joonas Korpisalo]
@@ -57,3 +57,13 @@ Joonas Korpisalo practiced with the Rangers on Friday for the first time in the 
 Winnipeg has lost eight straight (0-6-2), and Daws made his first Jets start on Friday. See our [Friday goalie recap](/articles/devils-hellebuyck-second-win-jets-daws-first-start-oct-31-2026/) for both sides of the Hellebuyck trade.
 
 We will update the [Nov. 1 board](/nhl/starting-goalies/2026-11-01/) as NHL.com projections, team announcements and morning-skate reports come in. Nothing here is betting advice.
+
+## The 5:15 p.m. note names two goalies and projects four more
+
+The italic line at the top is later than the table. It says Matt Tomkins and Laurent Brossoit have been named for Sunday, and that NHL.com now projects the Jets, Hurricanes, Wild and Capitals goalies. The paragraphs under it are the first version, written when no team had named a starter. Read them as the prior picture, then let the update sit on top. Daylight saving time ends in the US overnight, so the clock on this page is Eastern Standard Time. That changes the wall time, not the opponent.
+
+Edmonton and Ottawa are the two clubs on consecutive days. The Oilers play at the Islanders at 2 p.m. ET on Saturday, with Tristan Jarry in NHL.com's projection, then in Manhattan on Sunday. Sunday's Edmonton starter, in the original text, depends on Saturday and on what the Oilers announce. The Senators play at San Jose at 4 p.m. ET on Saturday, with Jonas Johansson projected, then at Anaheim on Sunday. The update's Tomkins and Brossoit lines are the named pieces of that second-night problem. They do not, inside this file, name Ottawa's Sunday goalie or New York's.
+
+The Rangers section is a practice report, not a starter. Joonas Korpisalo skated Friday for the first time in the regular season. Mike Sullivan called it a big step in a lower-body recovery. Korpisalo did not finish, and the piece says that was by design with the medical staff. Dylan Garand and James Reimer were the other goalies on the ice. New York had not played since Monday, when Reimer allowed three goals on eight shots before Garand came on, so both of those goalies are rested in this account. Rested does not pick between them, and a partial practice does not put Korpisalo in the Sunday net.
+
+Winnipeg's row in the table is Nico Daws after a 33-save night in a 5-2 loss at Florida, against Pyotr Kochetkov's 24 saves in a 3-2 win over Columbus. The Jets had lost eight straight, 0-6-2, and Daws had just made a first Jets start. The other last-start cells, Jesper Wallstedt, Charlie Lindgren, Sebastian Cossa, Joseph Woll and Ville Husso, are history from the box scores. They are not Sunday announcements. [The longer comparison of projections and the goalies who actually started](/articles/oct-31-2026-goalie-projections-versus-who-started/) is the right companion once Saturday's names are final and Sunday's morning reports start landing on the Nov. 1 board.

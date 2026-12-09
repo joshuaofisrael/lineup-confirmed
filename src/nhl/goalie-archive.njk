@@ -8,6 +8,18 @@ permalink: "/nhl/starting-goalies/{{ night.date }}/"
 eleventyComputed:
   title: "NHL Starting Goalies, {{ night.label }}"
   summary: "Expected and confirmed NHL starting goalies for {{ night.label }}, each linked to the team or reporter source."
+  updatedAt: "{{ nightBriefs[night.date].updated if nightBriefs[night.date] else night.updated }}"
 ---
 {% include "partials/goalie-board.njk" %}
+{% if nightBriefs[night.date] %}
+<figure class="story-figure">
+  <img src="{{ ('/assets/images/' ~ nightBriefs[night.date].image ~ '.webp') | url }}" alt="{{ nightBriefs[night.date].alt }}" width="{{ nightBriefs[night.date].width }}" height="{{ nightBriefs[night.date].height }}">
+  <figcaption><a href="{{ '/image-policy/' | url }}">AI-generated image</a></figcaption>
+</figure>
+<div class="prose">
+  {% for paragraph in nightBriefs[night.date].paragraphs %}
+  <p>{{ paragraph }}</p>
+  {% endfor %}
+</div>
+{% endif %}
 <p><a href="{{ '/nhl/starting-goalies/' | url }}">Tonight's starting goalies</a>. Confirmed starters from this night are in the <a href="{{ ('/nhl/starting-goalies/history/?date=' ~ night.date) | url }}">starting goalie history file</a> when the source is an NHL.com or club page.</p>

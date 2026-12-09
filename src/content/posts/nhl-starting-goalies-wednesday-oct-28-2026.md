@@ -2,10 +2,16 @@
 seoTitle: "NHL Starting Goalies Wednesday, Oct. 28, 2026: Logan Thompson Probable"
 title: "NHL Starting Goalies Wednesday, Oct. 28: Logan Thompson Probable for Capitals; Devils on a Back-to-Back"
 date: 2026-10-26
-updatedAt: 2026-10-27
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "Wednesday has four NHL games and no announced starters yet. NHL.com lists Capitals goalie Logan Thompson as probable to return, and New Jersey plays the second half of a back-to-back at Colorado."
 tags: [Wednesday slate, Capitals, Logan Thompson, Flyers, Oilers, Flames, Devils, Avalanche, Maple Leafs, Kraken]
+hero:
+  src: pads-and-mask-on-bench
+  alt: "White goalie pads and a caged goalie mask resting on a wooden locker-room bench, no logos"
+  caption: "AI-generated image"
+  width: 1200
+  height: 675
 sources:
   - title: "NHL schedule, October 28, 2026"
     url: https://www.nhl.com/schedule/2026-10-28
@@ -85,3 +91,13 @@ Both teams played Monday. Devin Cooley made 26 saves in Calgary's 5-2 win over T
 **Kraken: unconfirmed.** Joey Daccord started Saturday's 5-1 loss to Minnesota ([box score](https://www.nhl.com/gamecenter/min-vs-sea/2026/10/24/2026020179)).
 
 The [Tuesday board](/nhl/starting-goalies/2026-10-27/) covers the 11 games before this slate, and the [Thursday board](/nhl/starting-goalies/2026-10-29/) the 11 games after it. Nothing here is betting advice.
+
+## Four games, with Thompson probable and two second nights
+
+Wednesday, Oct. 28 is a four-game NHL schedule, and as of Tuesday evening in this file no team had named a Wednesday starter. The useful material is the latest goalie news plus the most recent box score. The Wednesday board is where a name becomes reported.
+
+Logan Thompson is the closest thing to a return, and he is still unconfirmed here. He has a lower-body injury. He took part in the first 40 minutes of Monday's practice. On Tuesday he was warming up for a second straight practice, then took part in a full practice and is listed as probable to return against the Flyers. Spencer Carbery called it a good sign and said the Capitals would see how Thompson came out of practice before making a Wednesday plan. That sequence is progress. It is not an announcement that Thompson starts. Charlie Lindgren remains the goalie who started Saturday's overtime win against Buffalo. Until Washington names Thompson, the board keeps him unconfirmed.
+
+Philadelphia's Wednesday is the second night of a back-to-back. Rick Tocchet named Dan Vladar to start Tuesday against Columbus. Joseph Woll started Saturday against Anaheim. The Flyers' Wednesday goalie is not named in this page. New Jersey is the other second night. Sheldon Keefe has Connor Hellebuyck making his Devils debut Tuesday in Dallas, and the team has not said who starts Wednesday in Colorado. Scott Wedgewood started Colorado's Sunday game, a 6-2 loss at Nashville, so the Avalanche at least have a recent starter on the record. They do not have a Wednesday announcement.
+
+The Battle of Alberta and the late Seattle game are rest-adjacent rather than back-to-backs, and still blank. Calgary and Edmonton both played Monday. Devin Cooley made 26 saves in a 5-2 Flames win over Toronto. Tristan Jarry made 26 saves in a 4-3 shootout loss to Detroit. Neither club has said who starts, and Edmonton is carrying Jarry and Matt Tomkins while Devon Levi is on injured reserve. Toronto's recent split is Sergei Bobrovsky on Monday in Calgary and Anthony Stolarz on Saturday in Edmonton. Seattle's last start in this file is Joey Daccord, Saturday's 5-1 loss to Minnesota. [A back-to-back changes the starter question for the Flyers and the Devils](/articles/nhl-back-to-back-starting-goalie-what-we-confirm/). It does not answer it inside this preview.
