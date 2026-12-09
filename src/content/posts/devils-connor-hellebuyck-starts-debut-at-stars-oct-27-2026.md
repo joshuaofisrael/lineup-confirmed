@@ -7,8 +7,8 @@ category: NHL Starting Goalies
 summary: "Sheldon Keefe confirmed Connor Hellebuyck starts Tuesday at Dallas, four days after the trade from Winnipeg. Casey DeSmith starts for the Stars. New Jersey plays at Colorado on Wednesday."
 tags: [Devils, Connor Hellebuyck, Jake Allen, Stars, Casey DeSmith, Avalanche]
 hero:
-  src: pads-mask-bench-nov-3
-  alt: "A plain goalie mask and leg pads resting on an empty team bench, with no logos or names"
+  src: empty-goal-crease-close
+  alt: "Empty hockey goal and crease on fresh ice, with no players, logos or readable text"
   caption: "AI-generated image"
   width: 1280
   height: 720

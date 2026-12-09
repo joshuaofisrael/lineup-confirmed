@@ -6,11 +6,11 @@ category: NHL Starting Goalies
 summary: "Devin Cooley has started each of Calgary's three straight wins ahead of Monday's game with Toronto. Here is where both creases stand before any starter is announced."
 tags: [Flames, Maple Leafs, Devin Cooley, Sergei Bobrovsky, Anthony Stolarz, Monday slate]
 hero:
-  src: pads-mask-bench-nov-3
-  alt: "A plain goalie mask and leg pads resting on an empty team bench, with no logos or names"
+  src: pads-and-mask-on-bench
+  alt: "White goalie pads and a caged goalie mask resting on a wooden locker-room bench, no logos"
   caption: "AI-generated image"
-  width: 1280
-  height: 720
+  width: 1200
+  height: 675
 sources:
   - title: "NHL On Tap: news and notes, October 26, 2026"
     url: https://www.nhl.com/news/nhl-on-tap-news-and-notes-october-26-2026
