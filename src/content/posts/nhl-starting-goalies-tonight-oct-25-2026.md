@@ -2,10 +2,16 @@
 seoTitle: "NHL Starting Goalies Tonight, Oct. 25, 2026: Confirmed & Expected"
 title: "NHL Starting Goalies Tonight (Sunday, Oct. 25, 2026): Schmid, Knight and Pickard Confirmed; Sorokin, Oettinger, Fowler, Skinner Expected"
 date: 2026-10-25
-updatedAt: 2026-10-25
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "Five NHL games Sunday. Akira Schmid and Spencer Knight started in Chicago, and Calvin Pickard is confirmed for Minnesota. Sorokin, Oettinger, Fowler, Skinner, Wedgewood, Annunen and Merilainen are expected."
 tags: [nhl, starting goalies, Islanders, Stars, Jake Oettinger, Ilya Sorokin]
+hero:
+  src: empty-goal-crease-close
+  alt: "Empty hockey goal and crease on fresh ice, with no players, logos or readable text"
+  caption: "AI-generated image"
+  width: 1280
+  height: 720
 sources:
   - title: "Wild Announce Goalie Plan For Saturday, Sunday's Back-To-Back"
     url: https://thehockeynews.com/nhl/minnesota-wild/game-day/wild-announce-goalie-plan-for-saturday-sundays-back-to-back
@@ -63,3 +69,11 @@ Five games are on the [NHL schedule](https://www.nhl.com/schedule/2026-10-25) fo
 - **Vancouver: unconfirmed.**
 
 This page will be updated as teams confirm starters after morning skates. Nothing here is betting advice.
+
+## The 5:20 p.m. update replaces two morning projections
+
+This page is two reports stacked. The evening update is the later one, and it changes the morning rundown in specific places. Spencer Knight, not Arvid Soderblom, started for Chicago against Florida. That is a box score, so Chicago's crease is no longer the projection that listed Soderblom first after Knight's previous five starts. The Islanders' own preview now expects Ilya Sorokin, not Semyon Varlamov, in Dallas. The morning section still says Varlamov is expected, ahead of Sorokin, from an earlier NHL.com projection the Islanders had not confirmed. If those two sentences disagree, the 5:20 p.m. ET paragraph is the one that moved.
+
+The same update adds projections that the morning copy left open. NHL.com projects Jacob Fowler and Stuart Skinner for the Heritage Classic, Scott Wedgewood and Justus Annunen in Nashville, and Leevi Merilainen for Vancouver. The morning Heritage Classic section had both Montreal and Winnipeg unconfirmed, with Skinner and Clay Stevenson as Winnipeg's options after the Connor Hellebuyck trade. The morning Nashville section had both clubs unconfirmed and refused to guess a Predators starter just because Nashville is on the second night of a back-to-back. The evening lines are still projections in the way this site uses that word, except where a box score or a team source has already settled the net. Chicago is settled by the box score. Florida was already settled in the morning: Akira Schmid is confirmed, Jacob Markstrom is out with an upper-body injury.
+
+Dallas in the morning text is Jake Oettinger expected, Casey DeSmith as backup, and the evening update does not contradict Oettinger. Minnesota is confirmed in both versions. John Hynes named Calvin Pickard for the second half of the back-to-back. Vancouver is the crease the morning file leaves blank, and the evening file only projects Merilainen. Five games, a mix of confirmed, expected and overwritten. [The difference between those labels is the confirmation standard](/articles/how-nhl-starting-goalies-get-confirmed/), which is why the morning copy would not fill Nashville from the schedule alone.

@@ -16,8 +16,7 @@ export default {
       return data.desk?.description || "";
     },
     updatedAt(data) {
-      if (data.desk?.slug === "nhl-starting-goalies") return "2026-11-21";
-      return data.updatedAt;
+      return "2026-12-09";
     },
   },
 };

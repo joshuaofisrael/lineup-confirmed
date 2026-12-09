@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 title: "Who's Starting Today: NHL Starting Goalies Tonight, Injuries and Lineups"
 summary: "Tonight's NHL starting goalies, NBA injury status and Premier League lineups, each marked expected or confirmed with a linked source. Updated daily."
+updatedAt: 2026-12-09
 kind: home
 permalink: /
 ---
@@ -21,6 +22,11 @@ permalink: /
   <p class="board-stale-notice"><strong>Awaiting today's NHL update.</strong> The starting-goalies board was last updated {{ nhlTonight.night.label }}. The latest stories are below. <a href="{{ '/nhl/starting-goalies/' | url }}">NHL starting goalies desk and archive</a>.</p>
 </section>
 {% endif %}
+<section class="prose" aria-labelledby="guides-heading">
+  <h2 id="guides-heading">Read before you trust a graphic</h2>
+  <p>The board is the daily answer. The guides are how to tell a real answer from a preview. On a hockey night, <a href="{{ '/articles/oct-31-2026-goalie-projections-versus-who-started/' | url }}">31 October 2026</a> shows six projected goalies who did not start, and one side of a game that was still only expected at our evening check. On a Premier League Saturday, the <a href="{{ '/articles/premier-league-team-sheet-when-lineups-can-be-published/' | url }}">team sheet clock</a> is the 2026/27 handbook: clubs file at least 75 minutes before kickoff and shall not publish the team until then. <a href="{{ '/articles/how-to-read-a-confirmed-football-lineup/' | url }}">Reading the XI</a> is a different skill, mostly a refusal to invent a formation the sheet did not file.</p>
+  <p>Basketball and football have their own documents. The <a href="{{ '/articles/nba-injury-report-deadlines-and-how-to-read-a-row/' | url }}">NBA injury report</a> is a local time deadline and a status, not a starting five. The <a href="{{ '/articles/nfl-inactive-list-90-minute-meeting/' | url }}">NFL inactive list</a> changes hands 90 minutes before kickoff, inside a meeting that is also about microphones and the roof. None of this is betting advice. The <a href="{{ '/about/' | url }}">about page</a> is who the desk is for, and the <a href="{{ '/editorial-policy/' | url }}">editorial policy</a> is what we will not publish to make a page look finished.</p>
+</section>
 <div class="home-grid">
   <section aria-labelledby="latest-heading">
     <h2 id="latest-heading" class="section-heading">Latest</h2>

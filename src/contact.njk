@@ -3,9 +3,15 @@ layout: layouts/page.njk
 title: Contact Us
 summary: Send a tip, correction or question.
 permalink: /contact/
+updatedAt: 2026-12-09
 formAction: "https://formsubmit.co"
 ---
-<p>Send us a tip, correction or question. We do not publish a street address.</p>
+<figure class="story-figure">
+  <img src="{{ '/assets/images/empty-goal-crease-close.webp' | url }}" alt="Empty hockey goal and crease on fresh ice, with no players, logos or readable text" width="1280" height="720">
+  <figcaption><a href="{{ '/image-policy/' | url }}">AI-generated image</a></figcaption>
+</figure>
+<p>Send a tip, a correction, or a question about how a page was reported. We do not publish a street address or a phone number, and the form is the route that reaches the desk. Messages go to the site owner so we can reply. They are not published, and they are not sold. The <a href="{{ '/privacy/' | url }}">privacy policy</a> is the longer version of that sentence.</p>
+<p>The useful message is specific. A correction names the article URL, quotes the sentence that is wrong, and links a public page a stranger could open. "Your goalie is wrong" with no game and no source leaves us guessing which row you mean. A tip works the same way. A club release, a league PDF, or a reporter's post is something we can check tonight. A private screenshot we cannot show a reader is not a source we will hang a confirmation on. The <a href="{{ '/corrections/' | url }}">corrections policy</a> is what happens after a real error, including the last updated date on the article.</p>
 <form id="contact-form" class="contact-form" action="{{ site.contactFormEndpoint }}" method="post" accept-charset="UTF-8">
   <input type="hidden" name="_subject" value="New contact form message">
   <input type="hidden" name="_captcha" value="false">
@@ -62,3 +68,8 @@ formAction: "https://formsubmit.co"
   <li>Tips: documents or pages a reader can open, not a claim with nowhere to check it.</li>
   <li>Replies go to the email address you entered. There is no account and no mailing list on this site.</li>
 </ul>
+<h2>What we do with it</h2>
+<p>We read the note and, when the point needs an answer, we write back to the address you typed. There is no ticket number and no public inbox. A correction that checks out is made on the article, not in a private email that leaves the page wrong for the next reader. If we cannot verify the claim, we say so. We do not add a starter because a message asked us to, and we do not remove a sourced injury because a player would rather it not be mentioned.</p>
+<p>The form asks for a name, an email address, and the message. Those fields are how a reply finds you. The hidden fields are for the form handler, including a honeypot that should stay empty and a short wait of a few seconds before the first submit, which is there to cut automated junk. If you send too quickly, the page asks you to wait and try again. That is the script under the form. It does not store a profile.</p>
+<p>Press, clubs, and readers use the same form. A club pointing at its own team sheet is a good tip. A request to call a projection confirmed, with no new document, is not. Advertising questions are not lineup tips. The <a href="{{ '/ad-disclosure/' | url }}">advertising disclosure</a> says advertisers do not choose starters. If you are writing about a factual error in a guide, name the rule and the PDF. The Premier League and NBA guides cite the file they were checked against, and a newer file is a reason to reopen them.</p>
+<p>We do not offer phone interviews, and we do not list a postal address. If your note is a copyright complaint, use the subject the <a href="{{ '/copyright/' | url }}">copyright page</a> asks for and include the elements that page lists. Ordinary mail about a lineup will not reach anyone faster than this form.</p>

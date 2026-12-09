@@ -7,18 +7,55 @@ pagination:
 permalink: "{{ desk.path }}"
 layout: layouts/section.njk
 ---
+<div class="prose">
+{% if desk.slug == "nhl-starting-goalies" %}
+<figure class="story-figure">
+  <img src="{{ '/assets/images/empty-crease-morning-skate.webp' | url }}" alt="Empty hockey rink at ice level with a red-framed goal and a light blue crease, no players, logos or text" width="1200" height="675">
+  <figcaption><a href="{{ '/image-policy/' | url }}">AI-generated image</a></figcaption>
+</figure>
+<p>This is the desk's daily page for one question: which of a team's two dressed goalies starts. The board below marks each name expected, confirmed, or still unconfirmed, and the note under the name is the source, not a vibe. Expected usually means a league projected lineup or a morning skate hint. Confirmed means a team, the league, or a reporter at the rink has said he starts, or the box score shows he did. We do not promote a projection because the other goalie is tired, and we do not leave a confirmed starter marked expected after the game.</p>
+<p>If you are new to the labels, read <a href="{{ '/articles/how-nhl-starting-goalies-get-confirmed/' | url }}">how a starter gets confirmed</a> before you argue with a row. The <a href="{{ '/articles/nhl-morning-skate-explained-starting-goalie/' | url }}">morning skate piece</a> is why "first off the ice" is a hint and not a decree. <a href="{{ '/articles/oct-31-2026-goalie-projections-versus-who-started/' | url }}">31 October 2026</a> is the worked example of a Saturday when six projected names did not start. Back to backs are their own decision, written up with Flyers, Devils, and Capitals nights that actually happened. The emergency backup on the roster is a different person again, and he is not the starter just because the regulars are being managed.</p>
+<p>Confirmed starts whose source is an NHL.com or club page are copied into the <a href="{{ '/nhl/starting-goalies/history/' | url }}">history file</a>. Reporter posts can confirm a name on the nightly board and still stay out of that download. Use the history file when you want the strict cut. Use the dated board when you want the projection that lost, still written down.</p>
+{% elif desk.slug == "nba-injury-status" %}
+<figure class="story-figure">
+  <img src="{{ '/assets/images/empty-outdoor-basketball-courts.webp' | url }}" alt="Empty outdoor basketball courts with hoops and a painted brick wall, no game in progress" width="1400" height="1050">
+  <figcaption>Empty outdoor courts in New York. Photograph by Eden, Janine and Jim, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Empty_Courts_(51185060136).jpg">Wikimedia Commons</a>. Not an NBA arena.</figcaption>
+</figure>
+<p>NBA news on this desk is availability, not a starting five. The league requires a participation status and a specific reason for any player whose night might be affected, on a clock that is local and that changes for a back to back and for an early tip. A morning file that says "not yet submitted" is often just early. An evening file can say Out or Available, and those words are not interchangeable with "might sit" once you have seen the column.</p>
+<p>The long version is <a href="{{ '/articles/nba-injury-report-deadlines-and-how-to-read-a-row/' | url }}">how to read the injury report</a>, including the 8:00 a.m. ET file on 9 December 2026 that had the next night's teams still unsubmitted, and the 11:00 p.m. file from 8 December that had real rows. Start there before you treat a blog's "questionable" as if the league had defined a percentage. We will not invent that percentage. Match notes, when we have a PDF time and a status, will sit under this introduction. A status of Out removes a player. It does not name his replacement.</p>
+{% elif desk.slug == "epl-lineups" %}
+<figure class="story-figure">
+  <img src="{{ '/assets/images/spain-vs-england-team-news-predicted-lineups-nations-league.webp' | url }}" alt="Empty football pitch under floodlights at twilight, with no players, clubs or readable text" width="1280" height="720">
+  <figcaption><a href="{{ '/image-policy/' | url }}">AI-generated image</a></figcaption>
+</figure>
+<p>Football on this desk splits in two, and the split is the whole point. Team news is who is out, who is a doubt, and who the manager says is training. A confirmed lineup is the team a club has published, names and substitutes, close enough to kickoff that the competition allows it. Mixing those up is how a Friday press conference gets screenshotted as the XI.</p>
+<p>For Premier League matches, the current handbook is the authority. <a href="{{ '/articles/premier-league-team-sheet-when-lineups-can-be-published/' | url }}">When a lineup can be published</a> walks through Rule L.23 and Rule K.95 in the 2026/27 book: the sheet is filed at least 75 minutes before kickoff, and the club shall not publish the team until that same minute. <a href="{{ '/articles/how-to-read-a-confirmed-football-lineup/' | url }}">How to read a confirmed lineup</a> uses Villa against Sunderland on 21 November 2026 to show what the string of names contains and what a formation nickname adds without permission. Nine names on the bench is the league maximum. It is not a running order.</p>
+<p>European ties and national team games are on this desk too, because readers land here looking for lineups, but they are not governed by the Premier League clock. Arsenal at Slavia Prague is a club team news post for a Champions League night. A Nations League report is not Rule L.29 with different shirts. Read the match page for the competition it names. The guides are for the league document. They are not a universal football law.</p>
+{% elif desk.slug == "nfl-starting-qbs" %}
+<figure class="story-figure">
+  <img src="{{ '/assets/images/dartmouth-memorial-field-goalpost.webp' | url }}" alt="Yellow goalposts in the foreground at a college football stadium, with the field and stands beyond" width="1400" height="933">
+  <figcaption>Goalposts at Memorial Field, Dartmouth, 11 October 2025. Photograph by Kenneth C. Zirkel, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dartmouth_Memorial_Field_goalpost.jpg">Wikimedia Commons</a>. A college stadium, not an NFL game.</figcaption>
+</figure>
+<p>The quarterback question has a late answer. NFL Football Operations describes a 90 minute officiating meeting at which each club's public relations staff hands over the Game Day Administration Report. That report includes the inactive list. It also includes microphone assignments and helmet communication designations, which are not the same list and do not mean a player is starting or sitting. Most of the stadium clock before that meeting, from field certification to the football inspection, does not name who dresses.</p>
+<p><a href="{{ '/articles/nfl-inactive-list-90-minute-meeting/' | url }}">The inactive list guide</a> is the countdown, with the timestamps that matter and the ones that do not. An inactive quarterback is not playing. A quarterback left off the inactive list is only cleared to dress. If two quarterbacks are active, the starter is still a separate fact, and this desk will not pretend the silence picked one of them. Friday practice words are not defined on the operations page this guide cites, so we do not invent what "questionable" is worth. When a sourced quarterback note runs, it will be linked here and labelled expected or confirmed the same way the goalie board is labelled. The sport changes. The unwillingness to guess does not.</p>
+{% elif desk.slug == "mlb-probable-pitchers" %}
+<p>Probable pitchers are a spring and summer desk. The season window on this hub is March to October, and between those months there is no honest daily board to publish. A November probable is a memory of a rotation, not a starter for a game that is not on the schedule. We are not going to invent April's names in December to make the page look alive.</p>
+<p>When the season is on, a probable pitcher is the starter a club has announced for that game, and he stays expected here until the lineup card or the first pitch shows he actually started. Clubs change a probable after a rainout, a short start the day before, or a scratch that arrives late. The announcement and the game are different documents, which is the same distinction the hockey board keeps between a morning projection and a box score. Closers and bullpen roles are the neighboring desk, not a footnote on the starter. Nothing in the offseason note is a prediction, and nothing on the site is betting advice. Coverage picks up with spring training news that has a club source, not with a guessed rotation.</p>
+{% elif desk.slug == "mlb-closers" %}
+<p>Closer and bullpen roles move in season, usually because a manager said so or because the save chances started going to someone else and the club confirmed it. From the end of the season until spring training there is no role to update. Publishing "the closer remains the closer" through the winter would be a sentence with no game under it.</p>
+<p>This page stays up so the desk has an address when the season returns. A role change will need a manager, a club announcement, or a reporter who covers the team, and it will be labelled as news rather than as advice about holds, saves, or fantasy roster spots. We do not rank bullpens, and we do not tell anyone who to stream. The probable starter, which is a different job and a different page, comes back on the same calendar. Until then the useful thing on this site is the in season work: goalies, football lineups, NBA availability, and the NFL inactive list. Check back when camps open and a club has actually named a ninth inning.</p>
+{% endif %}
+</div>
 {% if desk.slug == "nhl-starting-goalies" and nhlTonight.isCurrent %}
 {% set currentHeading = "Tonight's starters" %}
 {% include "partials/tonight-board.njk" %}
 {% elif desk.slug == "nhl-starting-goalies" %}
 <p class="board-stale-notice"><strong>Awaiting today's update.</strong> The board below the latest stories is previous-day information for {{ nhlTonight.night.label }}, not tonight's games. <a href="{{ ('/nhl/starting-goalies/' ~ nhlTonight.night.date ~ '/') | url }}">Dated archive for {{ nhlTonight.night.label }}</a>.</p>
-{% elif not desk.inSeason %}
-<p>This section is between seasons ({{ desk.season }}). Coverage resumes with spring training and Opening Day news.</p>
-{% else %}
-<p>This hub is launching. In-season news, injuries and lineup changes will appear here, each with its source.</p>
 {% endif %}
 {% if desk.slug == "nhl-starting-goalies" %}
 <h2>Goalie news</h2>
+{% elif desk.slug == "nba-injury-status" or desk.slug == "nfl-starting-qbs" or desk.slug == "epl-lineups" %}
+<h2>From this desk</h2>
 {% endif %}
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}

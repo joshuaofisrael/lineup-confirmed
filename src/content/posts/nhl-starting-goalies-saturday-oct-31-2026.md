@@ -2,10 +2,16 @@
 seoTitle: "NHL Starting Goalies Saturday, Oct. 31, 2026: 10-Game Slate Preview"
 title: "NHL Starting Goalies Saturday, Oct. 31, 2026: Flames on a Back-to-Back, Jarry and Sorokin Projected"
 date: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "Saturday has 10 NHL games starting at 1 p.m. ET. Calgary is the only team on the second night of a back-to-back, and NHL.com projects Tristan Jarry and Ilya Sorokin for Oilers at Islanders."
 tags: [Saturday slate, Flames, Oilers, Islanders, Tristan Jarry, Ilya Sorokin, Senators, Sabres, Kings]
+hero:
+  src: empty-rink-blue-line
+  alt: "Empty hockey rink from ice level, with a plain net beyond the blue line and no players or scoreboard text"
+  caption: "AI-generated image"
+  width: 1200
+  height: 675
 sources:
   - title: "NHL schedule, October 31, 2026"
     url: https://www.nhl.com/schedule/2026-10-31
@@ -50,3 +56,13 @@ Saturday, Oct. 31 has 10 games on the [NHL schedule](https://www.nhl.com/schedul
 - 10 p.m.: Calgary Flames at Colorado Avalanche
 
 Friday's three games, including Connor Hellebuyck's expected second start for New Jersey at Vegas, are on the [Oct. 30 board](/nhl/starting-goalies/2026-10-30/). Nothing here is betting advice.
+
+## Ten games, and only Calgary is playing on Friday too
+
+Saturday, Oct. 31 is a 10-game NHL schedule with the first two drops at 1 p.m. ET. When this preview was written, no team had named a starter. Most of those names were expected after Saturday's morning skate, and the Oct. 31 board is where a status moves from blank to expected or confirmed. Each board entry also keeps who started that team's previous game, which is the fallback when a coach has not spoken.
+
+Calgary is the scheduling outlier. The Flames are the only Saturday team that also plays Friday, at home against Seattle, before they go to Colorado at 10 p.m. ET. Dustin Wolf is the Friday starter in Pat Steinberg's report. Devin Cooley is out after a lower-body injury on Wednesday. Arsenii Sergeev was recalled from the AHL on Friday. That is a second-night decision with a thinned goalie group, not a routine repeat of whoever played last. The rest of the card had Friday off, so their Saturday choice is not a back-to-back recovery choice.
+
+The other named situations are projections or recent results, and the page keeps them in that lane. NHL.com lists Tristan Jarry first for Edmonton ahead of Matt Tomkins, and Ilya Sorokin first for the Islanders ahead of Semyon Varlamov, for a 2 p.m. ET game. Both are expected, not confirmed. The recent notes attached to them are Jarry's shutout of Calgary on Wednesday and Sorokin's 4-3 overtime win at Minnesota on Thursday. Ottawa's situation is a pull, not a projection of a healthy rotation. Jonas Johansson started Thursday's 6-5 overtime loss at Los Angeles and was replaced by Samuel Ersson after four goals on 16 shots. Ersson made 20 saves in relief. Ottawa had not said who starts Saturday. Buffalo's recent record in this preview is Colten Ellis winning a 7-6 game at Anaheim on Thursday, six goals against and all, after a 23-save shutout at San Jose two nights earlier. That is form, not a Saturday announcement.
+
+The other six times on the list, from the 1 p.m. ET pair through Pittsburgh, Toronto, Columbus and Calgary's late game, are on the schedule without a starter sentence in this file. Friday's three games, including Connor Hellebuyck's expected second start for New Jersey at Vegas, live on the Oct. 30 board instead. [What a back-to-back actually changes about the starter](/articles/nhl-back-to-back-starting-goalie-what-we-confirm/) is the frame for the Flames, and only the Flames, on this card.

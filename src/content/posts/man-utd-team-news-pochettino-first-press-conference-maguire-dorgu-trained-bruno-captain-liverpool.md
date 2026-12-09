@@ -4,7 +4,7 @@ seoTitle: 'Man Utd team news vs Liverpool: Pochettino presser, Maguire, Dorgu, S
 title: Pochettino says he will pick his first Man Utd team “tomorrow”, and Maguire
   and Dorgu have both trained
 date: '2026-11-20T15:10:00.000Z'
-updatedAt: '2026-11-20T15:10:00.000Z'
+updatedAt: 2026-12-09
 category: Premier League Lineups
 summary: In his first news conference as Manchester United head coach, Mauricio Pochettino
   confirmed Bruno Fernandes stays captain and said he will decide the squad for Liverpool
@@ -69,3 +69,11 @@ He also said he spent three hours on Thursday in one-to-one talks with players, 
 Pochettino has had only a few days with the squad, and he says the focus is "100% on Liverpool". Getting Maguire and Dorgu back helps a defence that conceded four against Aston Villa last time out. He did not say whether he will change the system or keep the team that drew that game.
 
 We will publish the confirmed lineups when the teams are announced, about an hour before kick-off.
+
+## Training is a session. The squad is a decision he dated for Saturday.
+
+Pochettino's first news conference did not name the eleven, and he put a clock on the decision. He said that as head coach he is the one who will decide the squad for Sunday, pick the eleven, and make the changes, and he placed that decision on Saturday. "Tomorrow" from a Friday presser is Saturday. That is more specific than a vague promise to look at it, and it is still not the team. Bruno Fernandes stays captain. Pochettino called him a very important player and said all the players need to feel they are important. The Telegraph adds that he expects to discuss Fernandes's contract extension after Sunday. After Sunday means the contract talk is sequenced behind the match. It is not a term, and it is not a team news item for Anfield. He also said he spent three hours on Thursday in one to one talks and thinks he missed some injured players. Missed some injured players is an admission that the first days have not covered the whole squad. It matches a coach who has had only a few days and who says the focus is entirely on Liverpool.
+
+The availability notes from Thursday's session are firmer than the press conference on two names and softer on the rest. United confirmed Maguire and Dorgu took part in the full session. Pochettino has not confirmed either for Sunday. A full session is the step past "being assessed," which is where the [Thursday preview](/articles/liverpool-vs-man-utd-team-news-pochettino-first-game-van-dijk-maguire/) had left Maguire's back and Dorgu's recovery. The step is real. The selection is not. Martinez is available, the suspension from the red card at Stamford Bridge having been served. Shaw is a doubt, per NBC Sports. Rashford is pushing to return. NBC describes a groin injury and the Standard refers to a hip problem, and neither says he is confirmed fit. Two outlets, two body regions, no confirmation. That disagreement is a reason to leave him off any penciled XI. Darlow and Heaven are question marks in NBC's account. Question marks are the right punctuation for a page that does not have the squad.
+
+Getting Maguire and Dorgu through a full session helps a defence that conceded four against Villa last time out. Helps is not "they start," and he did not say whether the system changes or whether he keeps the team that drew that game. Kickoff remains 4:30pm UK on Sunday at Anfield. The sheets come about an hour before, which is the window in the [team sheet guide](/articles/premier-league-team-sheet-when-lineups-can-be-published/). The judgment from Friday is small. The captaincy is settled. The full training for Maguire and Dorgu is settled. The eleven is a Saturday decision, and a coach who says he missed some injured players is telling you the first press conference was not the place that decision got made.

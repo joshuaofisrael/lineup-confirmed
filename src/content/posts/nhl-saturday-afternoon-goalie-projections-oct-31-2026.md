@@ -2,7 +2,7 @@
 seoTitle: "Saturday NHL Goalie Projections, Oct. 31: Afternoon Games"
 title: "Saturday Afternoon NHL Goalies: Luukkonen Projected at LA, Johansson Listed After Thursday's Pull"
 date: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "NHL.com's projected lineups are out for Saturday's six afternoon games. Ukko-Pekka Luukkonen is listed for Buffalo at Los Angeles and Jonas Johansson for Ottawa at San Jose. All are projections, not confirmations."
 tags: [Saturday slate, Sabres, Ukko-Pekka Luukkonen, Senators, Jonas Johansson, Kings, Sharks, Bruins, Blackhawks]
@@ -66,3 +66,13 @@ For Los Angeles, **Darcy Kuemper** is listed first, ahead of Anton Forsberg. NHL
 - **Oilers at Islanders (2 p.m.):** Tristan Jarry (Edmonton) and Ilya Sorokin (New York) are listed first, per [NHL.com](https://www.nhl.com/news/edmonton-oilers-new-york-islanders-game-preview-october-31-2026).
 
 None of these teams plays on Friday, so no one in the afternoon games is on a back-to-back. The evening games, including Calgary's back-to-back at Colorado, are covered in our [Saturday slate preview](/articles/nhl-starting-goalies-saturday-oct-31-2026/). Nothing here is betting advice.
+
+## A Friday list for six games that all had a night off
+
+NHL.com's projected lineups for these six afternoon games landed on Friday, and the goalie listed first is only the projected starter. That label is doing a lot of work. Buffalo, Los Angeles, Ottawa, San Jose, Chicago, Boston, St. Louis, Detroit, Tampa Bay, Nashville, Edmonton and the Islanders are all in the "expected" bucket on the Oct. 31 board until a team, a coach or a reporter at the rink says otherwise. None of them play on Friday, so nobody in this afternoon group is on the second night of a back-to-back. The workload excuse that sometimes flips a starter is not sitting in this particular set.
+
+The two 4 p.m. ET games are where the recent evidence pulls in two directions. Ukko-Pekka Luukkonen is listed first for Buffalo, with Colten Ellis second, even though Ellis started the last two, including Thursday's 7-6 win at Anaheim. Luukkonen's last appearance in this note is Oct. 24 against Washington, an overtime loss, and his player page has him at 3-3-3 with a .866 save percentage in nine games. For Los Angeles, Darcy Kuemper is listed first ahead of Anton Forsberg, with the extra detail that Kuemper skipped Friday's practice for maintenance and is still expected to play. Maintenance plus an expectation is not the same sentence as a confirmation.
+
+Ottawa's line is the other one with a pull attached. Jonas Johansson is listed first, Samuel Ersson second, after Johansson started Thursday's 6-5 overtime loss at Los Angeles and left after four goals on 16 shots. Ersson's 20 relief saves are in the box score. San Jose lists Yaroslav Askarov first ahead of Alex Nedeljkovic, and Ryan Warsofsky did not reveal lineup decisions at Friday's optional practice. An optional skate with no reveal is a thin basis for a starter.
+
+The four earlier games are cleaner on paper and still unconfirmed. Spencer Knight and Jeremy Swayman are listed first after Thursday losses. Joel Hofer and John Gibson are listed first after Thursday wins. Andrei Vasilevskiy and Juuse Saros are listed first for Lightning at Predators. Tristan Jarry and Ilya Sorokin are listed first for Oilers at Islanders. Wins and losses from Thursday are context, not a promise that the same goalie dresses Saturday. [Morning skate is where a lot of these calls actually get made](/articles/nhl-morning-skate-explained-starting-goalie/). The evening half of Saturday, including Calgary's back-to-back in Colorado, is a separate preview. This page stops at the six games before 5 p.m. ET.

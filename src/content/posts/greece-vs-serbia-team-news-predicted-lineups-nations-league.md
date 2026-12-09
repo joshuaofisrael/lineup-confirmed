@@ -3,7 +3,7 @@ seoTitle: Greece vs Serbia team news and predicted lineups, Nations League 16 No
 title: 'Greece vs Serbia team news: Kourbelis out, Serbia without suspended Dragojevic
   and Zivkovic'
 date: '2026-11-16T13:50:00.000Z'
-updatedAt: '2026-11-16T13:50:00.000Z'
+updatedAt: 2026-12-09
 category: Premier League Lineups
 summary: Kick-off is 7:45pm UK time (2:45pm ET) in Volos. Greece need a result to
   chase a quarter-final place after a 7-0 loss in the Netherlands; pointless Serbia
@@ -54,3 +54,13 @@ Vanja Dragojevic and Andrija Zivkovic are suspended after being sent off in Frid
 **Predicted Serbia XI (Sports Mole):** V. Milinkovic-Savic; Nedeljkovic, Gudelj, Milenkovic, Babic, Sukacev; Samardzic, Dzodic, S. Milinkovic-Savic; Cvetkovic, Tadic.
 
 FotMob's version pairs Luka Jovic with captain Dusan Tadic up front instead of Mihajlo Cvetkovic. Confirmed team sheets usually arrive about an hour before kick-off.
+
+## Two previews already disagree, which is why the sheet still matters
+
+Greece against Serbia in Volos is a last group game with the table doing more work than either predicted XI. Greece are second, level on eight points with Germany, after the defeat in the Netherlands. They need to match Germany's result against the Netherlands to stay in the top two. Serbia have lost all five and will finish bottom. They can still avoid automatic relegation to League B through the play offs, depending on results elsewhere. "Depending on results elsewhere" is the whole hedge. This page does not list those other games. It says the door is not fully shut, and it says Greece's door depends on matching Germany rather than on winning in a vacuum. Kickoff is 19:45 UTC, 7:45pm UK, 2:45pm ET, at the Panthessaliko Stadium.
+
+The team news that is actually an absence, rather than a preferred XI, is short. Kourbelis is expected to miss with an ankle injury, per Sports Mole. FotMob also lists Pelkas (knee) out and Michailidis (muscle) doubtful. Doubtful is not out. Expected to miss is not a club statement that he is ruled out in those words. The page is relaying two databases. It should not harden them into a medical bulletin.
+
+Then the predictions split, which is the useful part. Sports Mole's Greece XI runs Tzolakis, Rota, Mavropanos, Retsos, Tsimikas, Karetsas, Triantis, Androutsos, Tzolis, Pavlidis, Ioannidis. FotMob puts Charalampos Kostoulas in midfield instead of Nectarios Triantis. One midfield place, two answers, both labeled predicted. On Serbia's side the absences agree. Dragojevic and Zivkovic are suspended after being sent off in the defeat by Germany. Sports Mole expects a back five, with Dzodic joining Samardzic and Sergej Milinkovic-Savic, and Cvetkovic up with Tadic. FotMob pairs Luka Jovic with captain Tadic instead of Cvetkovic. So the sources agree on who cannot play and disagree on who leads the line and who sits in one Greek midfield spot.
+
+That disagreement is a reason to wait, not a puzzle to solve by picking the more confident preview. Confirmed team sheets usually arrive about an hour before kickoff. Reading that list without inventing a shape it does not prove is the work of the [lineup guide](/articles/how-to-read-a-confirmed-football-lineup/). Until then the judgment is plain. Trust the suspensions, treat Kourbelis as expected out rather than confirmed by a team sheet, and do not let either predicted attack look like the one Paunovic or the Greece coach has signed.

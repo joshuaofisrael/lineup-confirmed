@@ -2,7 +2,7 @@
 seoTitle: "Pyotr Kochetkov Is 9-0: Hurricanes Goalie Sets Franchise Record"
 title: "Pyotr Kochetkov Wins His Ninth Straight Start to Open the Season, a Hurricanes Record"
 date: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: 2026-12-09
 category: NHL Starting Goalies
 summary: "Kochetkov made 24 saves in a 3-2 win over Columbus and is 9-0-0, passing Frederik Andersen's franchise mark of eight wins to open a season. Carolina's next game is Sunday against Winnipeg."
 tags: [Hurricanes, Pyotr Kochetkov, Blue Jackets, Jet Greaves, Frederik Andersen]
@@ -47,3 +47,11 @@ The Hurricanes are 11-2-2 and have won 11 of their past 13.
 ## Next start
 
 Carolina's next game is Sunday, Nov. 1, at home against the Winnipeg Jets at 1 p.m. ET. Clocks in the U.S. go back an hour that morning. No starter is named for that game yet. We will add it to the board once Carolina or a reporter names one. Nothing here is betting advice.
+
+## The record is nine. Sunday is not attached to it.
+
+Kochetkov has started nine games and won nine. Thursday's 24 saves against Columbus are the one that broke Frederik Andersen's franchise mark of eight wins to open a season, the earlier mark the recap cites. The player page puts the season at a 1.66 goals against average, a .919 save percentage and one shutout. The shutout was Oct. 24 at St. Louis, all 24 shots. He also started Tuesday's win over Boston, 15 saves on 16 shots. Both of those starts are already on the [Oct. 27](/nhl/starting-goalies/2026-10-27/) and [Oct. 29](/nhl/starting-goalies/2026-10-29/) boards. A record built on named starts is a record. It is not a rotation rule that says the tenth start is his as well.
+
+Thursday's path is in the recap and should stay specific, because a one goal final can hide a comfortable lead. Martinook, Stankoven and Jankowski scored. Carolina led by three, 16 seconds into the third. Mateychuk and Johnson, on the power play, cut it to one. Kochetkov held on. Greaves made 24 saves for Columbus. Brind'Amour's line is the coach's size of the night: happy to get the win, the goalie played great, you move on. "You move on" is not "he starts Sunday." The Hurricanes' record, and the 11 wins in their past 13, are the team form around the streak. It does not say whether the other goalie is owed a night.
+
+Sunday, Nov. 1, is home against Winnipeg at 1 p.m. ET, and the clocks in the United States go back an hour that morning. No starter is named. Two starts already this week, Tuesday and Thursday, are a workload fact sitting next to an unnamed Sunday. The [back to back explainer](/articles/nhl-back-to-back-starting-goalie-what-we-confirm/) is about nights that are paired on the schedule. Sunday is not a second half of Thursday. It is the next game, with a day in between, and it is still unconfirmed. The judgment is to let the franchise record stand as Thursday's news and to leave the Jets game blank until Carolina or a reporter spends it. A nine game streak to open a season is rare enough without being asked to pick the next crease.

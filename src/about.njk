@@ -1,17 +1,38 @@
 ---
 layout: layouts/page.njk
 title: About
-summary: Who is starting today, labeled expected or confirmed, with a linked source for every status.
+summary: Who Lineup Confirmed is for, how the desk checks a starter, and when a page gets updated.
 permalink: /about/
+updatedAt: 2026-12-09
 ---
+<figure class="story-figure">
+  <img src="{{ '/assets/images/pads-and-mask-on-bench.webp' | url }}" alt="White goalie pads and a caged goalie mask resting on a wooden locker-room bench, no logos" width="1200" height="675">
+  <figcaption><a href="{{ '/image-policy/' | url }}">AI-generated image</a></figcaption>
+</figure>
 <p class="brand-line">{{ site.brandLine }}</p>
-<p>We answer one game-day question across the sports calendar: who is starting today? Right now that means NHL starting goalies every game night, with NBA injury status, Premier League lineups and NFL starting quarterback news alongside. MLB probable pitchers and closers return with spring training.</p>
-<h2>How we label starters</h2>
-<ul>
-<li><strong>Confirmed:</strong> a team, league or on-site beat reporter has said the player starts.</li>
-<li><strong>Expected:</strong> a credible projection, such as a league projected lineup or a morning-skate report, that is not official yet.</li>
-<li><strong>Unconfirmed:</strong> no reliable source yet. We do not guess.</li>
-</ul>
-<h2>Sourcing</h2>
-<p>Every status and every article links the source it relies on, and each article lists its sources. We write our own reports and do not copy other sites' lineup tables. Desk copy carries the byline {{ site.author }}.</p>
-<p>The publishing rules are on <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>. Errors are fixed on the page; see <a href="{{ '/corrections/' | url }}">Corrections</a>. Nothing on the site is betting advice.</p>
+<p>Lineup Confirmed is a game day desk. The reader who gets the most out of it already knows the sport and is missing one fact: who is starting, and how sure that fact is. A fan checking the net before leaving for the rink. Someone who wants the Premier League teams once the clubs are allowed to publish them, and not a newspaper's Friday guess dressed up as news. A reader who will open the source link. If you want a pick, a betting card, or a fantasy projection, this is the wrong site on purpose.</p>
+<p>The byline on desk copy is {{ site.author }}. That is the desk, not a pen name for a single correspondent. Stories are reported and edited under the rules on <a href="{{ '/editorial-policy/' | url }}">the editorial policy</a> and <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>. We do not publish a personal biography because the work is the pages, the sources under them, and the corrections when a page is wrong.</p>
+
+<h2>Who the pages are for</h2>
+<p>The daily piece of the site is the <a href="{{ '/nhl/starting-goalies/' | url }}">NHL starting goalie board</a>. Each team gets a goalie, a label, and a link. Confirmed means a team, the league, or a reporter at the rink has said he starts, or the box score shows he did. Expected means a credible projection, usually a morning skate note or a league projected lineup, that is not an announcement. Unconfirmed means we do not have that word yet. We do not fill the gap with a hunch. The <a href="{{ '/articles/how-nhl-starting-goalies-get-confirmed/' | url }}">confirmation guide</a> is the long version, tied to the rulebook rather than to folklore.</p>
+<p>Around that board, the desks follow the sports calendar. Premier League and other football team news lives on the <a href="{{ '/soccer/premier-league-lineups/' | url }}">football desk</a>, and it is labelled as team news or as a confirmed XI depending on what was actually published. The <a href="{{ '/articles/premier-league-team-sheet-when-lineups-can-be-published/' | url }}">team sheet guide</a> explains why a club cannot treat Friday and Saturday as the same document. NBA availability is a league injury report with local time deadlines, not a starting five. The <a href="{{ '/articles/nba-injury-report-deadlines-and-how-to-read-a-row/' | url }}">injury report guide</a> is the reading instructions. NFL quarterback news waits on the inactive list, which <a href="{{ '/articles/nfl-inactive-list-90-minute-meeting/' | url }}">Football Operations places 90 minutes before kickoff</a>, and even that list does not always name the starter. MLB probable pitchers and closers come back with the baseball season. Out of season, those hubs say so instead of pretending a March question has an October answer.</p>
+
+<h2>How a page is reported</h2>
+<p>A starter or an injury status needs a source a reader can open. The order we prefer is dull and deliberate. The club or the league first: a team site, an NHL.com preview or box score, the Premier League handbook when the question is what the sheet is allowed to contain, the NBA's own injury report PDF, NFL Football Operations when the question is when the inactive list moves. A reporter who is at the rink or in the mixed zone is a valid source for a confirmation, and the sentence should say who posted it. A second website's lineup table is not a source we copy. We write the note ourselves.</p>
+<p>Numbers get the same treatment. If a save total is not in the source we linked, it does not appear. When two league documents disagree, we say so and pick the one that is the official count, then leave the other figure visible so the change is not silent. The <a href="{{ '/nhl/starting-goalies/history/' | url }}">goalie history file</a> is a narrower cut of the same board: confirmed starts whose source is an NHL.com or club page. Reporter posts can confirm a starter on the nightly board and still stay out of that download. Both choices are on purpose.</p>
+<p>Guides are reported the same way, more slowly. A rule gets quoted or paraphrased from the PDF or the page we opened, with the date we opened it. The Premier League guide cites the 2026/27 handbook published on 21 October 2026, not a memory of an older rule number. If a figure is not in the document, the sentence does not get written. That is why some guides stop where a league page stops. An explainer that invents the missing paragraph is worse than a short one.</p>
+
+<h2>What gets updated, and what does not</h2>
+<p>Articles show a last updated date. That date is the <code>updatedAt</code> field, and it is the <code>dateModified</code> value in the page's structured data. It changes when the words change because a fact changed or because we rechecked a document and rewrote the passage. It does not change because we refreshed a server.</p>
+<p>A wrong fact is corrected on the article. The original publication date stays. The <a href="{{ '/corrections/' | url }}">corrections page</a> is the policy: what counts as an error, what is only a disagreement about emphasis, and how to send the note. If the whole piece is unsound we say so on the page rather than deleting the URL and hoping nobody noticed.</p>
+<p>Nightly boards carry the time they were last checked. A projection can sit there for hours. That is not neglect if the label still says expected. It is neglect if we have a box score and the label still says expected. Guides are reopened when the document they cite is replaced. A handbook with new rule numbers is a reason to edit the guide, not a reason to leave last season's citation up because the paragraph still sounds fine.</p>
+<p>We do not update a page to soften a true sentence, to add a player a club wishes we had mentioned, or to match a rival site's lineup. Opinion, analysis, and speculation are labelled at the top when a piece is one of those. A label is not a substitute for the sources under the facts.</p>
+
+<h2>What we will not publish</h2>
+<p>We do not guess a starter to fill a hole on the board. We do not give betting, fantasy, or financial advice, and we do not take wagers. A page can be useful to someone who bets. That is not why it is written, and it is a bad tool for it, because expected means the fact is not closed. Health, law, and money come up only as general information tied to a source, with a disclaimer when the subject needs one. We do not write a diagnosis off an injury report reason line.</p>
+<p>Pictures are not evidence. The illustrations on reported articles are generated, captioned as such, and linked to the <a href="{{ '/image-policy/' | url }}">image policy</a>. They do not show a real player and they are not a photograph of the game. When a page uses a Creative Commons photograph, the caption names the photographer, the licence, and the original. A picture of a college field on an NFL explainer is labelled as a college field.</p>
+<p>Advertising does not pick the starter. The <a href="{{ '/ad-disclosure/' | url }}">advertising disclosure</a> says that in the terms that matter: advertisers do not review which player we mark expected or confirmed. If that ever changes, the disclosure changes first.</p>
+
+<h2>How to argue with us</h2>
+<p>Use the <a href="{{ '/contact/' | url }}">contact form</a>. A useful note has the page URL, the sentence, and a public source a reader can open. "You are wrong" with no link is a mood, and we cannot check a mood. Tips work the same way. Documents, not vibes. We reply to the email address you type when a reply is needed. There is no account and no mailing list.</p>
+<p>The <a href="{{ '/topics/' | url }}">topic list</a> is the map. The <a href="{{ '/archive/' | url }}">archive</a> is every story. If you only have a minute, start with the goalie board on a game night, or with the team sheet guide on a Saturday, and open one source before you trust the label.</p>

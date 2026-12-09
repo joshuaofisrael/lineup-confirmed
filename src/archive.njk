@@ -1,9 +1,21 @@
 ---
 layout: layouts/section.njk
 title: Archive
-summary: Every published story, newest first.
+summary: Every published story, newest first, and how that list differs from the nightly boards.
 permalink: /archive/
+updatedAt: 2026-12-09
 ---
+<div class="prose">
+<figure class="story-figure">
+  <img src="{{ '/assets/images/pads-mask-bench-nov-3.webp' | url }}" alt="A plain goalie mask and leg pads resting on an empty team bench, with no logos or names" width="1280" height="720">
+  <figcaption><a href="{{ '/image-policy/' | url }}">AI-generated image</a></figcaption>
+</figure>
+<p>This list is every story the desk has published, newest first. It is not the goalie board. A board is one night, with a label on every starter and a source under the name. A story is a reported note: a debut, a confirmation that arrived before the game, a team sheet, an injury that changes who can be on the sheet. Some nights have both. The story might say a coach named the goalie at the morning skate, and the dated board is where that name sits next to the other games.</p>
+<p>Use the archive when you remember the player and not the date. Use the <a href="{{ '/nhl/starting-goalies/' | url }}">NHL desk</a> when you want the whole slate, and the <a href="{{ '/nhl/starting-goalies/history/' | url }}">history file</a> when you want only the confirmed starts that cite NHL.com or a club page. Football, NBA, and NFL pieces are in this list too. The evergreen guides are the ones that stay useful after the game is over: the <a href="{{ '/articles/premier-league-team-sheet-when-lineups-can-be-published/' | url }}">team sheet clock</a>, <a href="{{ '/articles/how-to-read-a-confirmed-football-lineup/' | url }}">reading a confirmed XI</a>, the <a href="{{ '/articles/nba-injury-report-deadlines-and-how-to-read-a-row/' | url }}">NBA report</a>, the <a href="{{ '/articles/nfl-inactive-list-90-minute-meeting/' | url }}">inactive list</a>, and the <a href="{{ '/articles/oct-31-2026-goalie-projections-versus-who-started/' | url }}">31 October goalie slate</a>. Older match notes stay up because the fact of who was confirmed that day does not expire. If a fact in one of them is wrong, the <a href="{{ '/corrections/' | url }}">corrections page</a> is how to say so.</p>
+<p>Dates on the list are publication dates. The last updated line on the story itself is the one that moves when we correct it. A page can be old and still be the best account of that night, especially when the note kept the projection that turned out wrong. Do not skip those. They are how the desk shows its working, not a junk drawer.</p>
+<p>Order is publication time, not importance. A short confirmation from a Tuesday can sit above a guide from the same week. That is not an editorial ranking. It is the log. If you want the pieces that still answer a question next month, use the guides linked above rather than scrolling until a headline looks timeless. Match notes are allowed to sound like the day they were written. Guides are the ones we reopen when a rulebook changes.</p>
+<p>Drafts and stories held for a later publish time are not in this list. If a page you expected is missing, it may not have gone out yet, or the URL may have been a guess. The <a href="{{ '/topics/' | url }}">topic index</a> is the other way in. Searching your memory for the opponent usually works better than searching for the word "confirmed," which is on half the football headlines and means a specific thing on the hockey board.</p>
+</div>
 {% set stories = collections.publishedPosts %}
 {% set emptyNote = "No story has been published yet." %}
 {% include "partials/story-list.njk" %}

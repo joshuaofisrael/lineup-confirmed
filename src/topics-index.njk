@@ -3,10 +3,20 @@ layout: layouts/page.njk
 title: Topics
 seoTitle: "Sports lineup hubs · Lineup Confirmed"
 summary: "Browse Lineup Confirmed by sport: NHL starting goalies, NBA injury status, Premier League lineups, NFL starting quarterbacks, and MLB pitcher desks."
-updatedAt: 2026-11-21
+updatedAt: 2026-12-09
 permalink: /topics/
 ---
-<p>These pages group our game-day reporting by sport. Every starter or injury status is labelled expected or confirmed and linked to its source. Confirmed NHL starts with a league or club source are also in the <a href="{{ '/nhl/starting-goalies/history/' | url }}">starting goalie history file</a>. Nothing here is betting advice.</p>
+<figure class="story-figure">
+  <img src="{{ '/assets/images/empty-rink-blue-line.webp' | url }}" alt="Empty hockey rink from ice level, with a plain net beyond the blue line and no players or scoreboard text" width="1200" height="675">
+  <figcaption><a href="{{ '/image-policy/' | url }}">AI-generated image</a></figcaption>
+</figure>
+<p>Each desk below is a sport with its own document. The NHL page is a nightly goalie board. The football page mixes Premier League team sheets with European and international team news, and the guides on that desk say which clock applies. The NBA page is an injury report, not a starting five. The NFL page is about the inactive list that moves 90 minutes before kickoff, which still may not name the quarterback if two of them dress. Baseball is quiet from the end of the season until spring training, and those hubs say so instead of inventing a winter rotation.</p>
+<p>Confirmed NHL starts with a league or club source are also in the <a href="{{ '/nhl/starting-goalies/history/' | url }}">starting goalie history file</a>. If you want the rules of the desk rather than tonight's names, start with <a href="{{ '/about/' | url }}">about</a> and the <a href="{{ '/editorial-policy/' | url }}">editorial policy</a>. The long reads are the <a href="{{ '/articles/premier-league-team-sheet-when-lineups-can-be-published/' | url }}">Premier League team sheet</a>, <a href="{{ '/articles/how-to-read-a-confirmed-football-lineup/' | url }}">how to read an XI</a>, the <a href="{{ '/articles/nba-injury-report-deadlines-and-how-to-read-a-row/' | url }}">NBA injury report</a>, the <a href="{{ '/articles/nfl-inactive-list-90-minute-meeting/' | url }}">NFL inactive list</a>, and <a href="{{ '/articles/oct-31-2026-goalie-projections-versus-who-started/' | url }}">which 31 October projections survived</a>.</p>
+<h2>Which desk to open</h2>
+<p>If the question is "who is in goal tonight," open NHL even if you also care about a football match later. The board is built for that hour. If the question is "have the teams dropped," open the football desk and check the time against the handbook before you believe a graphic. Seventy five minutes before a Premier League kickoff is the publication minute in the current book. Earlier than that, you are reading team news or a prediction, and the page should be honest about which.</p>
+<p>If the question is "is he playing," the sport changes the document. Basketball wants the injury report PDF and its timestamp, because Out and Available are different rows and a morning file can still say the team has not submitted. American football wants the inactive list from the 90 minute meeting, and then a second look at whether the quarterback you care about is merely active or actually starting. Baseball, out of season, wants patience. A probable pitcher page with no games is not a service.</p>
+<p>The cards under this note are the doors. The story counts on them are a measure of how much we have reported, not a ranking of the sports. A quiet desk can still have a long guide. Read the guide before you decide the desk is empty.</p>
+<p>Nothing in the cards is a tip. Expected means the fact is still open. If you need a closed fact, wait for the label to say confirmed and then open the source anyway. The <a href="{{ '/archive/' | url }}">archive</a> is the log of stories. This page is the map of desks. They answer different questions, and using one when you wanted the other is how a single game note gets mistaken for the whole slate.</p>
 <ul class="story-list">
 {% for item in site.categories %}
   {% set stories = collections.posts | whereCategory(item.name) %}
