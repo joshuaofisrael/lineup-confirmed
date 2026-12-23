@@ -16,8 +16,12 @@ parentHub:
   <header class="page-head">
     <h1>{{ title }}</h1>
     <p class="dek">{{ summary }}</p>
-    <p class="last-updated">Last updated <time datetime="2026-11-21">November 21, 2026</time>. The file is rebuilt from the nightly board.</p>
+    <p class="last-updated">File rebuilt from the nightly board. Last verified board date: <time datetime="{{ goalieHistory.boardEnd }}">{{ goalieHistory.boardEnd | displayDate }}</time>. Confirmed rows currently run through <time datetime="{{ goalieHistory.coverageEnd }}">{{ goalieHistory.coverageEnd | displayDate }}</time>.</p>
   </header>
+
+  <div class="board-freshness" data-board-date="{{ goalieHistory.boardEnd }}">
+    <p class="board-stale-notice" role="status"{% if goalieHistory.boardEnd == nhlTonight.today %} hidden{% endif %}><strong>Stale history file.</strong> The nightly board in this build runs through {{ goalieHistory.boardEnd | displayDate }}. Confirmed league-sourced rows run through {{ goalieHistory.coverageEnd | displayDate }}. This is not a list of today's starters, and a missing later night is not filled in with a guessed name.</p>
+  </div>
 
   <div class="prose">
     <p>This file lists <strong>{{ goalieHistory.rows.length }}</strong> confirmed NHL starts from the nights on our <a href="{{ '/nhl/starting-goalies/' | url }}">starting goalie board</a>. The board runs from {{ goalieHistory.boardStart | displayDate }} through {{ goalieHistory.boardEnd | displayDate }}. Rows in the file run from {{ goalieHistory.coverageStart | displayDate }} through {{ goalieHistory.coverageEnd | displayDate }}, which is every confirmed start in that span whose cited source is an NHL.com page or an NHL club page. <a href="{{ '/nhl/starting-goalies/history.csv' | url }}">Download the same rows as CSV</a>.</p>
@@ -41,7 +45,8 @@ parentHub:
     <h2>Check another night</h2>
     <p>The dated boards include projections and reporter notes that this file leaves out.</p>
     <ul>
-      <li><a href="{{ '/nhl/starting-goalies/' | url }}">Tonight's starting goalies</a></li>
+      <li><a href="{{ '/nhl/starting-goalies/' | url }}">NHL starting goalies desk</a></li>
+      <li><a href="{{ '/nhl/goalie-rotation/' | url }}">NHL goalie rotation reference</a></li>
       <li><a href="{{ '/nhl/starting-goalies/2026-10-31/' | url }}">Saturday, Oct. 31, 2026, the night with the corrected Sorokin line</a></li>
       <li><a href="{{ '/nhl/starting-goalies/2026-11-02/' | url }}">Monday, Nov. 2, 2026, still projections</a></li>
       <li><a href="{{ '/articles/how-nhl-starting-goalies-get-confirmed/' | url }}">What confirmed, expected, and unconfirmed mean on this desk</a></li>
@@ -83,7 +88,7 @@ parentHub:
 
   <div class="cite-box" id="cite">
     <h2>Cite this file</h2>
-    <p>Lineup Confirmed, “Who started in goal? NHL starting goalie history,” <a href="{{ '/nhl/starting-goalies/history/' | url }}">https://lineupconfirmed.com/nhl/starting-goalies/history/</a>, accessed November 21, 2026. For one start, cite the source URL on that row as well. The CSV of these rows is <a href="{{ '/nhl/starting-goalies/history.csv' | url }}">https://lineupconfirmed.com/nhl/starting-goalies/history.csv</a>.</p>
+    <p>Lineup Confirmed, “Who started in goal? NHL starting goalie history,” <a href="{{ '/nhl/starting-goalies/history/' | url }}">https://lineupconfirmed.com/nhl/starting-goalies/history/</a>. For one start, cite the source URL on that row as well. The CSV of these rows is <a href="{{ '/nhl/starting-goalies/history.csv' | url }}">https://lineupconfirmed.com/nhl/starting-goalies/history.csv</a>.</p>
     <p>The nightly board is the update owner. When a night is added or a confirmation changes, the next build of this page and the CSV follow it. This desk does not sell the file, and it does not ask other sites to link here.</p>
   </div>
 
@@ -127,3 +132,4 @@ parentHub:
   }
 })();
 </script>
+<script src="{{ '/assets/js/board-date.js' | url }}" defer></script>

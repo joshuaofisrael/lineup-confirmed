@@ -1,0 +1,144 @@
+---
+layout: layouts/base.njk
+title: "NHL goalie rotation: recent verified starts by team"
+seoTitle: "NHL goalie rotation: recent verified starts by team"
+summary: "A fan reference of each NHL team's recent confirmed starts from this desk's board, with consecutive starts, the next game in the file, and confirmed vs projected labels kept separate."
+date: 2026-12-23
+updatedAt: 2026-12-23
+permalink: /nhl/goalie-rotation/
+kind: page
+parentHub:
+  name: NHL Starting Goalies
+  url: /nhl/starting-goalies/
+---
+<article class="page rotation-page">
+  <header class="page-head">
+    <h1>{{ title }}</h1>
+    <p class="dek">{{ summary }}</p>
+    <p class="last-updated">Built from the nightly board, {{ goalieRotation.boardStart | displayDate }} through {{ goalieRotation.boardEnd | displayDate }}. Last board check <time datetime="{{ goalieRotation.lastVerified }}">{{ goalieRotation.lastVerified | utcStamp }}</time>.</p>
+  </header>
+
+  <div class="board-freshness" data-board-date="{{ goalieRotation.boardEnd }}" data-today="{{ goalieRotation.today }}">
+    <p class="board-stale-notice" role="status"{% if not goalieRotation.stale %} hidden{% endif %}>
+      <strong>Stale file.</strong>
+      The latest night on this desk's board is {{ goalieRotation.lastVerifiedLabel }}.
+      Sports date in this build: <span data-today-label>{{ goalieRotation.todayLabel }}</span>
+      {% if goalieRotation.daysBehind > 0 %}(<span data-days-behind>{{ goalieRotation.daysBehind }}</span> {{ "day" if goalieRotation.daysBehind == 1 else "days" }} later){% endif %}.
+      Later starts are left blank until they are on the board. We do not guess a starter name.
+    </p>
+  </div>
+
+  <div class="prose">
+    <p>This page is a factual fan reference. It lists what this desk has already recorded. It is not a prediction of who starts next, and it is not betting, fantasy, or gambling advice.</p>
+    <p>An <strong>observed start</strong> here is a board entry marked confirmed, with a named goalie and a linked source. A projection stays labelled <strong>Projected</strong>. If the board has no reliable word, the line stays <strong>Unconfirmed</strong> and no name is filled in. The labels match <a href="{{ '/articles/how-nhl-starting-goalies-get-confirmed/' | url }}">how a starter gets confirmed</a>.</p>
+    <p>Each team shows up to the last 10 verified starts in the file, how many of the latest verified starts belong to the same goalie, and the next game listed for that team on the board. If that game date is already past, the page says so and does not invent a later opponent.</p>
+    <p>Without JavaScript, every team card is on this page. Each team name is a bookmarkable link. JavaScript adds pin buttons, a team filter, and a copy-link control for the status card. Pins stay in this browser only.</p>
+  </div>
+
+  <noscript>
+    <p class="note">JavaScript is off. The team cards below still list verified starts, sources, and the last game in the file. Pinning and the copy-link button need JavaScript. Use the team links to jump to a card.</p>
+  </noscript>
+
+  <div class="rotation-tools">
+    <label for="rotation-filter">Find a team</label>
+    <input id="rotation-filter" class="history-filter" type="search" placeholder="Try Oilers, Boston, or canucks" autocomplete="off">
+    <p class="rotation-pin-note" id="rotation-pin-note">Pinned teams stay at the top of this list in this browser.</p>
+  </div>
+
+  <nav class="rotation-jump" aria-label="NHL teams">
+    <ul>
+      {% for team in goalieRotation.teams %}
+      <li><a href="#{{ team.slug }}">{{ team.short }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+
+  <p id="rotation-empty" class="history-empty" hidden>No team matches that filter. Clear the box to see every club.</p>
+
+  <div class="rotation-list" id="rotation-list">
+    {% for team in goalieRotation.teams %}
+    <article class="rotation-card" id="{{ team.slug }}" data-team="{{ team.slug }}" data-short="{{ team.short }}" data-team-name="{{ team.name }} {{ team.short }}">
+      <header class="rotation-card-head">
+        <h2><a href="#{{ team.slug }}">{{ team.name }}</a></h2>
+        <div class="rotation-card-actions">
+          <button type="button" class="rotation-pin" data-pin="{{ team.slug }}" aria-pressed="false">Pin {{ team.short }}</button>
+          <button type="button" class="rotation-share" data-share="{{ team.slug }}">Copy status link</button>
+        </div>
+      </header>
+
+      <div class="status-card" id="status-{{ team.slug }}">
+        <p class="status-card-kicker">Status card · {{ team.name }}</p>
+        {% if team.lastStart %}
+        <p><strong>Last verified start:</strong> {{ team.lastStart.goalie }} on {{ team.lastStart.label }} vs {{ team.lastStart.opponentName }}. <span class="status status-confirmed">Confirmed</span></p>
+        <p><strong>Consecutive verified starts by that goalie in this file:</strong> {{ team.consecutive }}</p>
+        {% else %}
+        <p><strong>Last verified start:</strong> none in this file. We do not guess a name.</p>
+        {% endif %}
+        {% if team.nextGame %}
+        <p><strong>Next game in this file:</strong> {{ team.nextGame.label }}, {{ team.nextGame.time }}, vs {{ team.nextGame.opponentName }}.
+          {% if team.nextGame.confirmed and team.nextGame.goalie %}
+          {{ team.nextGame.goalie }} <span class="status status-confirmed">Confirmed</span>
+          {% elif team.nextGame.projected and team.nextGame.goalie %}
+          {{ team.nextGame.goalie }} <span class="status status-expected">Projected</span> — a projection, not a confirmed start.
+          {% else %}
+          Starter unconfirmed. <span class="status status-unconfirmed">Unconfirmed</span> We do not guess a name.
+          {% endif %}
+        </p>
+        {% elif team.lastGameInFile %}
+        <p><strong>Next scheduled game:</strong> no later game for {{ team.short }} is on this desk's board after {{ goalieRotation.boardEnd | displayDate }}.</p>
+        <p><strong>Last game in this file:</strong> {{ team.lastGameInFile.label }}, {{ team.lastGameInFile.time }}, vs {{ team.lastGameInFile.opponentName }}.
+          {% if team.lastGameInFile.confirmed and team.lastGameInFile.goalie %}
+          {{ team.lastGameInFile.goalie }} <span class="status status-confirmed">Confirmed</span>
+          {% elif team.lastGameInFile.projected and team.lastGameInFile.goalie %}
+          {{ team.lastGameInFile.goalie }} <span class="status status-expected">Projected</span> — a projection, not a confirmed start.
+          {% else %}
+          Starter unconfirmed. <span class="status status-unconfirmed">Unconfirmed</span> We do not guess a name.
+          {% endif %}
+        </p>
+        {% else %}
+        <p><strong>Next scheduled game:</strong> no game for {{ team.short }} is on this desk's board.</p>
+        {% endif %}
+        <p class="status-card-source">
+          {% if team.lastGameInFile and team.lastGameInFile.sourceUrl %}
+          Source for the last game in the file: <a href="{{ team.lastGameInFile.sourceUrl }}" rel="noopener">{{ team.lastGameInFile.sourceName }}</a>.
+          Board check: <time datetime="{{ team.lastGameInFile.boardUpdated }}">{{ team.lastGameInFile.boardUpdated | utcStamp }}</time>.
+          {% else %}
+          No sourced game for this team is in the current file.
+          {% endif %}
+        </p>
+        <p class="status-card-share">Share: <a href="{{ team.sharePath | url }}">{{ team.sharePath }}</a></p>
+      </div>
+
+      <h3>Recent verified starts</h3>
+      {% if team.recentStarts.length %}
+      <ol class="rotation-starts">
+        {% for start in team.recentStarts %}
+        <li>
+          <a href="{{ start.boardPath | url }}">{{ start.date }}</a>
+          · {{ start.goalie }}
+          · vs {{ start.opponentName }}
+          · <span class="status status-confirmed">Confirmed</span>
+          · <a href="{{ start.sourceUrl }}" rel="noopener">{{ start.sourceName }}</a>
+          · checked <time datetime="{{ start.boardUpdated }}">{{ start.boardUpdated | utcStamp }}</time>
+        </li>
+        {% endfor %}
+      </ol>
+      {% if team.verifiedStartCount > team.recentStarts.length %}
+      <p class="game-note">Showing the last {{ team.recentStarts.length }} of {{ team.verifiedStartCount }} verified starts in this file.</p>
+      {% endif %}
+      {% else %}
+      <p>No confirmed start for {{ team.short }} is in this file yet. We do not guess a name.</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+
+  <div class="prose">
+    <h2>How to read a card</h2>
+    <p>Confirmed means a team, the league, an on-site reporter, or a box score already on the nightly board said that goalie started or would start. Projected means a credible projection, such as NHL.com's projected lineups, and it is not treated as an observed start. Unconfirmed means this desk does not have reliable word, so the card does not invent a name.</p>
+    <p>Consecutive verified starts count backward through confirmed names in this file only. A night that is missing from the board is not filled in. The <a href="{{ '/nhl/starting-goalies/' | url }}">starting goalies desk</a> is the game-night board. The <a href="{{ '/nhl/starting-goalies/history/' | url }}">history file</a> is the narrower league-sourced download.</p>
+    <p>Nothing on this page is betting advice. See the <a href="{{ '/disclaimer/' | url }}">disclaimer</a>.</p>
+  </div>
+</article>
+<script src="{{ '/assets/js/board-date.js' | url }}" defer></script>
+<script src="{{ '/assets/js/goalie-rotation.js' | url }}" defer></script>
