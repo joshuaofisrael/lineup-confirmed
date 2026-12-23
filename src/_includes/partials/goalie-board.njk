@@ -1,4 +1,4 @@
-<p class="board-meta">Games on {{ night.label }}. Last checked <time datetime="{{ night.updated }}">{{ night.updated | replace("T"," ") | replace(":00Z"," UTC") }}</time>. Statuses: <strong>Confirmed</strong> = team, league or on-site reporter says he starts. <strong>Expected</strong> = credible projection, not official. <strong>Unconfirmed</strong> = no reliable word yet.</p>
+<p class="board-meta">Games on {{ night.label }}. Last checked <time datetime="{{ night.updated }}">{{ night.updated | utcStamp }}</time>. Statuses: <strong>Confirmed</strong> = team, league or on-site reporter says he starts. <strong>Expected</strong> = credible projection, not official. <strong>Unconfirmed</strong> = no reliable word yet. We do not guess a starter name.</p>
 <div class="goalie-board">
 {% for g in night.games %}
   <section class="game-card" aria-label="{{ g.matchup }}">

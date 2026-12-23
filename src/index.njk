@@ -14,12 +14,15 @@ permalink: /
 <section class="tonight">
   {% set currentHeading = "NHL starting goalies tonight" %}
   {% include "partials/tonight-board.njk" %}
-  <p><a href="{{ '/nhl/starting-goalies/' | url }}">Full NHL starting goalies page and archive</a></p>
+  <p><a href="{{ '/nhl/starting-goalies/' | url }}">Full NHL starting goalies page and archive</a> · <a href="{{ '/nhl/goalie-rotation/' | url }}">NHL goalie rotation reference</a></p>
 </section>
 {% else %}
-<section class="tonight" aria-label="NHL board status">
-  <p class="board-stale-notice"><strong>Awaiting today's NHL update.</strong> The starting-goalies board was last updated {{ nhlTonight.night.label }}. The latest stories are below. <a href="{{ '/nhl/starting-goalies/' | url }}">NHL starting goalies desk and archive</a>.</p>
+<section class="tonight" aria-label="NHL board status" data-board-date="{{ nhlTonight.night.date }}">
+  {% set staleBoardOnPage = false %}
+  {% include "partials/board-freshness.njk" %}
+  <p>The latest stories are below. The last verified starter names stay on the <a href="{{ '/nhl/starting-goalies/' | url }}">NHL starting goalies desk and archive</a>. We do not guess tonight's names. Team-by-team verified starts are on the <a href="{{ '/nhl/goalie-rotation/' | url }}">goalie rotation reference</a>.</p>
 </section>
+<script src="{{ '/assets/js/board-date.js' | url }}" defer></script>
 {% endif %}
 <div class="home-grid">
   <section aria-labelledby="latest-heading">

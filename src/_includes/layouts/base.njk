@@ -3,7 +3,7 @@
 <head>
   {% include "partials/head.njk" %}
 </head>
-<body class="{{ kind or 'page' }}">
+<body class="{{ kind or 'page' }}"{% if staleTitle %} data-stale-title="{{ staleTitle }}"{% endif %}>
   {% include "partials/header.njk" %}
   <main id="main" tabindex="-1">
     <div class="wrap">

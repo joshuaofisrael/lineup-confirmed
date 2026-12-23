@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import site from "./src/_data/site.js";
-import { coerceDate, formatDisplayDate, isFreshNews, toIso, toRfc822 } from "./lib/dates.js";
+import { coerceDate, formatDisplayDate, formatUtcStamp, isFreshNews, toIso, toRfc822 } from "./lib/dates.js";
 import { freshNewsPosts, renderNewsSitemap } from "./lib/news-sitemap.js";
 import { absoluteUrl, pathPrefixFromSiteUrl, prefixRootUrls } from "./lib/site-url.js";
 import { buildCrumbs, renderBreadcrumbNav, renderJsonLd } from "./lib/structured-data.js";
@@ -40,6 +40,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("src/assets");
 
   eleventyConfig.addFilter("displayDate", formatDisplayDate);
+  eleventyConfig.addFilter("utcStamp", formatUtcStamp);
   eleventyConfig.addFilter("isoDate", toIso);
   eleventyConfig.addFilter("relatedPosts", (posts, url, category, n = 4) =>
     [...(posts || [])]

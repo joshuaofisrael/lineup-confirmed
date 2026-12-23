@@ -9,5 +9,10 @@ eleventyComputed:
   title: "NHL Starting Goalies, {{ night.label }}"
   summary: "Expected and confirmed NHL starting goalies for {{ night.label }}, each linked to the team or reporter source."
 ---
+<div class="board-freshness" data-board-date="{{ night.date }}">
+  <p class="board-last-verified">Dated archive for {{ night.label }}. Last checked <time datetime="{{ night.updated }}">{{ night.updated | utcStamp }}</time>. This page is the record for that night. It is not a claim about tonight's starters.</p>
+  <p class="board-stale-notice" role="status"{% if night.date == nhlTonight.today %} hidden{% endif %}><strong>Not today's board.</strong> These names belong to {{ night.label }}. We do not carry them forward as tonight's starters, and we do not guess a name that is missing here.</p>
+</div>
 {% include "partials/goalie-board.njk" %}
-<p><a href="{{ '/nhl/starting-goalies/' | url }}">Tonight's starting goalies</a>. Confirmed starters from this night are in the <a href="{{ ('/nhl/starting-goalies/history/?date=' ~ night.date) | url }}">starting goalie history file</a> when the source is an NHL.com or club page.</p>
+<p><a href="{{ '/nhl/starting-goalies/' | url }}">NHL starting goalies desk</a>. Confirmed starters from this night are in the <a href="{{ ('/nhl/starting-goalies/history/?date=' ~ night.date) | url }}">starting goalie history file</a> when the source is an NHL.com or club page. Team-by-team verified starts are on the <a href="{{ '/nhl/goalie-rotation/' | url }}">goalie rotation reference</a>.</p>
+<script src="{{ '/assets/js/board-date.js' | url }}" defer></script>

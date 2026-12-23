@@ -1,0 +1,22 @@
+{% set sel = nhlTonight %}
+{% set night = sel.night %}
+<div class="board-freshness" data-board-date="{{ night.date }}" data-today="{{ sel.today }}">
+  <p class="board-last-verified">
+    Last verified
+    {% if night.updated %}
+    <time datetime="{{ night.updated }}">{{ night.updated | utcStamp }}</time>
+    {% else %}
+    on the {{ night.label }} board
+    {% endif %}
+    for <span class="board-date-label">{{ night.label }}</span>.
+    Sports date in this build: <span data-today-label>{{ sel.todayLabel }}</span> (US Eastern).
+  </p>
+  <p class="board-stale-notice" role="status"{% if sel.isCurrent %} hidden{% endif %}>
+    <strong>Stale board.</strong>
+    This is not today's starting-goalie list.
+    {% if staleBoardOnPage %}The names below are from {{ night.label }} only{% else %}The last verified names are on the {{ night.label }} board{% endif %}
+    {% if sel.daysBehind == 1 %}(one day before <span data-today-label>{{ sel.todayLabel }}</span>){% elif sel.daysBehind > 1 %}(<span data-days-behind>{{ sel.daysBehind }}</span> days before <span data-today-label>{{ sel.todayLabel }}</span>){% endif %}.
+    We do not guess tonight's starters.
+    <a href="{{ ('/nhl/starting-goalies/' ~ night.date ~ '/') | url }}">Dated archive for {{ night.label }}</a>.
+  </p>
+</div>
