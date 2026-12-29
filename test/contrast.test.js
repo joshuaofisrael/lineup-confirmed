@@ -39,6 +39,13 @@ test("text colors in the stylesheet meet WCAG AA", () => {
     ["header-muted", "header"],
     ["gold", "header"],
     ["ink", "banner"],
+    ["muted", "card"],
+    ["link", "card"],
+    ["accent", "paper"],
+    ["accent", "card"],
+    ["on-status", "confirmed"],
+    ["on-status", "expected"],
+    ["on-status", "unconfirmed"],
   ];
   for (const [foreground, background] of pairs) {
     const ratio = contrast(color(foreground), color(background));
