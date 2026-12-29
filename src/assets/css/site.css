@@ -574,6 +574,12 @@ main:focus { outline: none; }
 .status-confirmed { background: #0b6b2e; color: #fff; }
 .status-expected { background: #8a5a00; color: #fff; }
 .status-unconfirmed { background: #4a5563; color: #fff; }
+.status-out { background: #4a5563; color: #fff; }
+.status-doubtful { background: #8a5a00; color: #fff; }
+.status-questionable { background: #8a5a00; color: #fff; }
+.status-probable { background: #0b6b2e; color: #fff; }
+.status-available { background: #0b6b2e; color: #fff; }
+.injury-team { margin: 0.65rem 0 0.2rem; }
 .board-meta { font-size: 0.9rem; color: #33404d; }
 .legal-line { margin-top: 2rem; font-size: 0.9rem; color: #33404d; }
 .next-reads {

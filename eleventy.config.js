@@ -67,6 +67,15 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("whereCategory", (posts, name) =>
     (posts || []).filter((post) => post.data.category === name),
   );
+  eleventyConfig.addFilter("postsOnDate", (posts, ymd) =>
+    (posts || []).filter((post) => toIso(post.date).slice(0, 10) === ymd),
+  );
+  eleventyConfig.addFilter("postsBeforeDate", (posts, ymd) =>
+    (posts || []).filter((post) => {
+      const stamp = toIso(post.date).slice(0, 10);
+      return stamp && stamp < ymd;
+    }),
+  );
   eleventyConfig.addFilter("whereTag", (posts, tag) =>
     (posts || []).filter((post) => (post.data.tags || []).includes(tag)),
   );
