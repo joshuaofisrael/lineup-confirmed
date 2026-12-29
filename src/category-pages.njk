@@ -12,6 +12,18 @@ layout: layouts/section.njk
 {% include "partials/tonight-board.njk" %}
 {% elif desk.slug == "nhl-starting-goalies" %}
 <p class="board-stale-notice"><strong>Awaiting today's update.</strong> The board below the latest stories is previous-day information for {{ nhlTonight.night.label }}, not tonight's games. <a href="{{ ('/nhl/starting-goalies/' ~ nhlTonight.night.date ~ '/') | url }}">Dated archive for {{ nhlTonight.night.label }}</a>.</p>
+{% elif desk.slug == "nba-injury-status" %}
+{% if nbaTonight.isCurrent %}
+<p>Statuses below are from the NBA official injury report posted at {{ nbaTonight.report.reportTime }} on {{ nbaTonight.report.label }}.</p>
+{% include "partials/nba-injury-board.njk" %}
+{% else %}
+<p>The latest official NBA injury report on this desk is for {{ nbaTonight.report.label }}, not tonight. Earlier game notes below are archived coverage, not current statuses.</p>
+{% include "partials/nba-injury-board.njk" %}
+{% endif %}
+<div class="prose">
+<p>This desk reports who is in, out or questionable for NBA games, from official team and league reports.</p>
+<p>A status is published only when a named source supports it. Between-game speculation stays out unless an official report or a named beat source has said it.</p>
+</div>
 {% elif not desk.inSeason %}
 <p>This section is between seasons ({{ desk.season }}). Coverage resumes with spring training and Opening Day news.</p>
 {% else %}
@@ -21,8 +33,24 @@ layout: layouts/section.njk
 <h2>Goalie news</h2>
 {% endif %}
 {% set stories = collections.posts | whereCategory(desk.name) %}
+{% if desk.slug == "nba-injury-status" %}
+{% set currentStories = stories | postsOnDate(nbaTonight.today) %}
+{% set pastStories = stories | postsBeforeDate(nbaTonight.today) %}
+{% if currentStories.length %}
+<h2>Today's NBA reports</h2>
+{% set stories = currentStories %}
+{% set emptyNote = "No NBA story has been published today." %}
+{% include "partials/story-list.njk" %}
+{% endif %}
+<h2>Past reports</h2>
+<p>These notes are dated coverage from earlier games. They are kept as an archive and do not describe tonight's statuses.</p>
+{% set stories = pastStories %}
+{% set emptyNote = "No earlier NBA injury report has been published yet." %}
+{% include "partials/story-list.njk" %}
+{% else %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
 {% include "partials/story-list.njk" %}
+{% endif %}
 {% if desk.slug == "nhl-starting-goalies" %}
 {% if not nhlTonight.isCurrent %}
 <h2>Previous board</h2>

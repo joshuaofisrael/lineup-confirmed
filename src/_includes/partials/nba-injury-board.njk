@@ -1,0 +1,23 @@
+{% set report = nbaTonight.report %}
+<div class="tonight-board nba-injury-board" data-board-date="{{ report.date }}">
+  {% if not nbaTonight.isCurrent %}
+  <p class="board-stale-notice"><strong>Not tonight's report.</strong> The statuses below are from the NBA official injury report for {{ report.label }}, not {{ nbaTonight.todayLabel }}.</p>
+  {% endif %}
+  <h2 class="board-heading">{% if nbaTonight.isCurrent %}Tonight's official statuses{% else %}Official statuses for {{ report.label }}{% endif %}</h2>
+  <p class="board-meta">Games on {{ report.label }}. Report posted <time datetime="{{ report.updated }}">{{ report.reportTime }}</time>. Statuses are the league designations on that report: Out, Doubtful, Questionable, Probable or Available. Source: <a href="{{ report.source.url }}" rel="noopener">{{ report.source.name }}</a>. The league index is <a href="{{ report.indexUrl }}" rel="noopener">NBA.com injury report</a>.</p>
+  <div class="goalie-board">
+  {% for g in report.games %}
+    <section class="game-card" aria-label="{{ g.matchup }}">
+      <h3>{{ g.matchup }} <span class="game-time">{{ g.time }}</span></h3>
+      {% for side in [g.away, g.home] %}
+      <p class="injury-team"><strong>{{ side.team }}</strong></p>
+      <ul>
+        {% for player in side.players %}
+        <li><strong>{{ player.name }}:</strong> <span class="status status-{{ player.status | lower }}">{{ player.status }}</span> <span class="game-note">{{ player.reason }}</span></li>
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    </section>
+  {% endfor %}
+  </div>
+</div>
