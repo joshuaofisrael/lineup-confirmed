@@ -15,6 +15,8 @@
   --gold: #9FDBEA;
   --banner: #E7F1F8;
   --accent: #18758C;
+  --red: #B42318;
+  --red-bright: #F07171;
   --confirmed: #0B6B2E;
   --expected: #8A4B08;
   --unconfirmed: #3F4C5A;
@@ -43,6 +45,8 @@ body {
 img, svg { max-width: 100%; }
 
 .brand-mark { max-width: none; }
+
+.brand-mark path { stroke: var(--red-bright); }
 
 a {
   color: var(--link);
@@ -147,7 +151,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .topics {
   background: var(--card);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 3px solid var(--red);
 }
 
 .topic-list a {
@@ -162,19 +166,23 @@ a:hover { text-decoration-thickness: 2px; }
 .topic-list a:hover {
   color: var(--link);
   text-decoration: underline;
-  border-bottom-color: var(--line);
+  border-bottom-color: var(--red);
 }
 
 .topic-list a[aria-current="page"] {
   color: var(--link);
   font-weight: 700;
-  border-bottom-color: var(--accent);
+  border-bottom-color: var(--red);
   box-shadow: none;
+}
+
+.company-nav a:hover,
+.company-nav a[aria-current="page"] {
+  box-shadow: inset 0 -3px 0 var(--red-bright);
 }
 
 .company-nav a[aria-current="page"] {
   font-weight: 700;
-  box-shadow: inset 0 -3px 0 var(--gold);
 }
 
 main { padding-block: 1.5rem 3rem; }
@@ -223,6 +231,18 @@ main:focus { outline: none; }
   font-size: 1rem;
   font-weight: 700;
   margin: 0 0 0.75rem;
+}
+
+.section-heading::before,
+.home-rail h2::before,
+.board-heading::before {
+  content: "";
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.45rem;
+  background: var(--red);
+  vertical-align: 0.08em;
 }
 
 .home-rail section + section { margin-top: 1.75rem; }
@@ -376,7 +396,7 @@ main:focus { outline: none; }
   font-size: 0.95rem;
 }
 
-.desk-card:hover { border-color: var(--accent); }
+.desk-card:hover { border-color: var(--red); }
 
 .home-rail .process { margin: 0.25rem 0 0; padding-left: 1.25rem; }
 
