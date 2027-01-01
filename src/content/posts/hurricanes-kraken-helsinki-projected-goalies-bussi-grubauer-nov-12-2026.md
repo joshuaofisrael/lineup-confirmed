@@ -4,11 +4,10 @@ seoTitle: 'Hurricanes vs Kraken starting goalies (Nov. 12): Bussi, Grubauer proj
 title: 'Hurricanes vs. Kraken in Helsinki: Bussi and Grubauer projected to start the
   Global Series opener'
 date: '2026-11-12T13:30:00.000Z'
-updatedAt: '2026-11-12T13:30:00.000Z'
+updatedAt: '2027-01-01T00:00:00.000Z'
 category: NHL Starting Goalies
-summary: NHL.com's projected lineups list Brandon Bussi first in goal for Carolina
-  and Philipp Grubauer first for Seattle for Thursday's noon ET Global Series game
-  at Veikkaus Arena. Neither team had announced a starter at our check.
+summary: "This URL previously tracked third-party projected lineups. Copied projection output is withheld pending rights review."
+
 tags:
 - nhl
 - starting goalies
@@ -38,28 +37,15 @@ sources:
   url: https://www.nhl.com/news/topic/global-series/carolina-hurricanes-seattle-kraken-global-series-finland-perfect-time-for-taylor-hall-1000th-game
   publisher: NHL.com
   date: '2026-11-11'
+legalHold: copiedProjections
 ---
 
-The Carolina Hurricanes and Seattle Kraken open the 2026 NHL Global Series Finland at Veikkaus Arena in Helsinki on Thursday at 12 p.m. ET, and [NHL.com's projected lineups](https://www.nhl.com/news/nhl-lineup-projections-2026-27-season) list Brandon Bussi and Philipp Grubauer first in goal.
+<div class="legal-hold-notice" role="note">
+  <h2>Projection copy held</h2>
+  <p>The prior version of this page republished or closely tracked third-party projected lineups. That copied output is withheld under <code>LEGAL_HOLD_COPIED_PROJECTIONS</code> until written rights are on file. The URL stays live. The original Markdown is preserved in <code>_legal_hold/posts/hurricanes-kraken-helsinki-projected-goalies-bussi-grubauer-nov-12-2026.md</code>.</p>
+  <p>We will replace held material with team, league, or on-site reporter announcements (labeled <strong>confirmed</strong> or <strong>reported</strong>) or with Lineup Confirmed independent projections labeled <strong>projected</strong> and timestamped. See our <a href="https://lineupconfirmed.com/sources-ethics/">Sources &amp; Ethics</a> page and the <a href="https://www.nhl.com/">NHL.com</a> site for primary announcements.</p>
+  <p>Last hold check: 1 January 2027.</p>
+</div>
 
-Those are projections, not team announcements. At our check at 8:30 a.m. ET, neither club had named a starter.
+This page is not betting or fantasy advice. For current boards, use the [NHL starting goalies](https://lineupconfirmed.com/nhl/starting-goalies/) desk.
 
-## Goalie status: Hurricanes vs. Kraken (Thursday, 12 p.m. ET)
-
-- **Hurricanes:** Brandon Bussi, **expected** (listed first in NHL.com's projection, with Pyotr Kochetkov second)
-- **Kraken:** Philipp Grubauer, **expected** (listed first in NHL.com's projection, with Joey Daccord second)
-
-TV and streaming listed by NHL.com: HHN, Prime Video, CARNHL, KONG, NHLN, SN+ and TVAS.
-
-## Lineup notes
-
-- **Hurricanes:** Jordan Staal (calf) has practiced twice on the trip but is not expected to play Thursday, per [NHL.com](https://www.nhl.com/news/nhl-lineup-projections-2026-27-season). Mike Reilly, Alexander Nikishin, Nicolas Deslauriers and Cayden Primeau are projected scratches.
-- **Kraken:** Defenseman Ryan Lindgren has moved from a non-contact jersey to a regular one in practice, but coach Lane Lambert said he is not 100 percent sure Lindgren will be ready on this trip, per the [NHL Status Report](https://www.nhl.com/news/nhl-status-report-news-and-notes-november-11-2026). Jared McCann (lower body), Jacob Melanson, Curtis Douglas and Lindgren (upper body) are listed injured. Finnish goalie Nikke Kokko is a projected scratch.
-
-## Taylor Hall's 1,000th game
-
-Hall is projected on the Hurricanes' third line with Mark Jankowski and Seth Jarvis. Thursday will be his 1,000th NHL game, making him the first player to reach the mark outside North America, [NHL.com reported](https://www.nhl.com/news/topic/global-series/carolina-hurricanes-seattle-kraken-global-series-finland-perfect-time-for-taylor-hall-1000th-game). He has 793 points in 999 games.
-
-Carolina (14-3-2) enters with the best record in the NHL; Seattle is 9-6-1. The teams meet again in Helsinki on Saturday.
-
-Check the teams' official accounts close to puck drop for the confirmed starters.

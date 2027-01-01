@@ -43,7 +43,7 @@ sources:
     date: 2026-10-31
   - title: "Anthony Stolarz starts for Leafs tonight"
     url: https://x.com/patersonjeff/status/2116587656394211619
-    publisher: Jeff Paterson (Daily Faceoff Vancouver) on X
+    publisher: Jeff Paterson on X
     date: 2026-10-31
   - title: "Blue Jackets at Stars projected lineups"
     url: https://www.nhl.com/news/columbus-blue-jackets-dallas-stars-game-preview-october-31-2026
@@ -78,8 +78,8 @@ Seven of Saturday night's eight starters are now named. Only Vancouver's is stil
 
 ## Maple Leafs at Canucks, 7 p.m. ET
 
-**Maple Leafs: Anthony Stolarz, confirmed.** "Anthony Stolarz starts for Leafs tonight," Daily Faceoff Vancouver's [Jeff Paterson posted](https://x.com/patersonjeff/status/2116587656394211619). NHL.com had listed Stolarz first, with Sergei Bobrovsky second.
+**Maple Leafs: Anthony Stolarz, confirmed.** "Anthony Stolarz starts for Leafs tonight," [Jeff Paterson posted](https://x.com/patersonjeff/status/2116587656394211619).
 
-**Canucks: Leevi Merilainen, expected.** He is still only a projection: [NHL.com lists him first](https://www.nhl.com/news/toronto-maple-leafs-vancouver-canucks-game-preview-october-31-2026), with Kevin Lankinen second, and we had not seen a team or reporter confirmation at our 5:15 p.m. ET check.
+**Canucks: Leevi Merilainen, unconfirmed on this page.** A prior note here tracked an NHL.com projected lineup. Copied third-party projections are withheld (`LEGAL_HOLD_COPIED_PROJECTIONS`) until written rights are on file. At the 5:15 p.m. ET check on 31 Oct 2026 we had not seen a team or on-site reporter confirmation for Vancouver.
 
 Every game is on the [Oct. 31 board](/nhl/starting-goalies/2026-10-31/), along with the afternoon results in our [afternoon recap](/articles/saturday-afternoon-goalies-dipietro-annunen-jarry-shutout-oct-31-2026/). Nothing here is betting advice.

@@ -461,9 +461,14 @@ main:focus { outline: none; }
   margin-top: 1.5rem;
   padding-top: 1rem;
   border-top: 1px solid rgba(243, 212, 138, 0.45);
+  color: var(--header-muted);
 }
 
 .footer-legal p { margin: 0.35rem 0; }
+.footer-legal a {
+  color: var(--gold);
+  text-decoration: underline;
+}
 .copyright { color: var(--header-text); }
 
 .contact-form {
@@ -709,3 +714,96 @@ main:focus { outline: none; }
 .history-table a { overflow-wrap: anywhere; }
 
 .history-empty { color: var(--muted); }
+
+.cookie-banner {
+  position: sticky;
+  bottom: 0;
+  z-index: 30;
+  background: var(--header);
+  color: var(--header-text);
+  border-top: 1px solid rgba(243, 212, 138, 0.35);
+  padding: 1rem 0;
+  font-family: var(--sans);
+}
+
+.cookie-banner[hidden],
+.cookie-settings[hidden] { display: none !important; }
+
+.cookie-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.cookie-copy {
+  flex: 1 1 18rem;
+  max-width: 42rem;
+}
+
+.cookie-copy h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  color: var(--gold);
+}
+
+.cookie-copy p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--header-muted);
+}
+
+.cookie-copy a { color: var(--gold); }
+
+.cookie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.cookie-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 700;
+  padding: 0.65rem 1.1rem;
+  cursor: pointer;
+  min-width: 7.5rem;
+}
+
+.cookie-btn-primary {
+  background: var(--gold);
+  color: var(--header);
+}
+
+.cookie-btn-secondary {
+  background: transparent;
+  color: var(--header-text);
+  border-color: var(--header-muted);
+}
+
+.cookie-btn:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.cookie-settings {
+  margin: 0.75rem auto 1.25rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+
+.legal-hold-notice {
+  border: 1px solid var(--line);
+  background: var(--banner);
+  padding: 1rem 1.1rem;
+  margin: 1rem 0 1.5rem;
+  font-family: var(--sans);
+}
+
+.legal-hold-notice h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.1rem;
+}

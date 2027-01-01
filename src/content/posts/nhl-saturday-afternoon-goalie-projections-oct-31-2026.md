@@ -2,9 +2,10 @@
 seoTitle: "Saturday NHL Goalie Projections, Oct. 31: Afternoon Games"
 title: "Saturday Afternoon NHL Goalies: Luukkonen Projected at LA, Johansson Listed After Thursday's Pull"
 date: 2026-10-30
-updatedAt: 2026-10-30
+updatedAt: '2027-01-01T00:00:00.000Z'
 category: NHL Starting Goalies
-summary: "NHL.com's projected lineups are out for Saturday's six afternoon games. Ukko-Pekka Luukkonen is listed for Buffalo at Los Angeles and Jonas Johansson for Ottawa at San Jose. All are projections, not confirmations."
+summary: "This URL previously tracked third-party projected lineups. Copied projection output is withheld pending rights review."
+
 tags: [Saturday slate, Sabres, Ukko-Pekka Luukkonen, Senators, Jonas Johansson, Kings, Sharks, Bruins, Blackhawks]
 hero:
   src: pads-and-mask-on-bench
@@ -45,24 +46,15 @@ sources:
     url: https://www.nhl.com/gamecenter/ott-vs-lak/2026/10/29/2026020212
     publisher: NHL.com
     date: 2026-10-30
+legalHold: copiedProjections
 ---
-NHL.com published projected lineups on Friday for the six Saturday games that start before 5 p.m. ET. The goalie listed first is the projected starter. These are projections, not team announcements, so every goalie below is **expected** on the [Oct. 31 board](/nhl/starting-goalies/2026-10-31/). Teams usually confirm after Saturday's morning skate.
 
-## Sabres at Kings (4 p.m. ET)
+<div class="legal-hold-notice" role="note">
+  <h2>Projection copy held</h2>
+  <p>The prior version of this page republished or closely tracked third-party projected lineups. That copied output is withheld under <code>LEGAL_HOLD_COPIED_PROJECTIONS</code> until written rights are on file. The URL stays live. The original Markdown is preserved in <code>_legal_hold/posts/nhl-saturday-afternoon-goalie-projections-oct-31-2026.md</code>.</p>
+  <p>We will replace held material with team, league, or on-site reporter announcements (labeled <strong>confirmed</strong> or <strong>reported</strong>) or with Lineup Confirmed independent projections labeled <strong>projected</strong> and timestamped. See our <a href="https://lineupconfirmed.com/sources-ethics/">Sources &amp; Ethics</a> page and the <a href="https://www.nhl.com/">NHL.com</a> site for primary announcements.</p>
+  <p>Last hold check: 1 January 2027.</p>
+</div>
 
-NHL.com's [Sabres at Kings projection](https://www.nhl.com/news/buffalo-sabres-los-angeles-kings-game-preview-october-31-2026) lists **Ukko-Pekka Luukkonen** first for Buffalo, with Colten Ellis second. Ellis started the last two games, including Thursday's 7-6 win at Anaheim. Luukkonen last played Oct. 24 against Washington, an overtime loss, and is 3-3-3 with a .866 save percentage in nine games, per his [NHL.com player page](https://www.nhl.com/player/ukko-pekka-luukkonen-8480045).
+This page is not betting or fantasy advice. For current boards, use the [NHL starting goalies](https://lineupconfirmed.com/nhl/starting-goalies/) desk.
 
-For Los Angeles, **Darcy Kuemper** is listed first, ahead of Anton Forsberg. NHL.com says Kuemper did not practice Friday for maintenance but is expected to play.
-
-## Senators at Sharks (4 p.m. ET)
-
-**Jonas Johansson** is listed first for Ottawa, with Samuel Ersson second, in the [Senators at Sharks projection](https://www.nhl.com/news/ottawa-senators-san-jose-sharks-game-preview-october-31-2026). Johansson started Thursday's 6-5 overtime loss at Los Angeles and was replaced after allowing four goals on 16 shots; Ersson made 20 saves in relief, the [box score](https://www.nhl.com/gamecenter/ott-vs-lak/2026/10/29/2026020212) shows. San Jose lists **Yaroslav Askarov** first, ahead of Alex Nedeljkovic. NHL.com notes Sharks coach Ryan Warsofsky did not reveal lineup decisions at Friday's optional practice.
-
-## The four early games
-
-- **Blackhawks at Bruins (1 p.m.):** Spencer Knight (Chicago) and Jeremy Swayman (Boston) are listed first, per [NHL.com](https://www.nhl.com/news/chicago-blackhawks-boston-bruins-game-preview-october-31-2026). Both started in losses on Thursday.
-- **Blues at Red Wings (1 p.m.):** Joel Hofer (St. Louis) and John Gibson (Detroit) are listed first, per [NHL.com](https://www.nhl.com/news/st-louis-blues-detroit-red-wings-game-preview-october-31-2026). Both won on Thursday.
-- **Lightning at Predators (2 p.m.):** Andrei Vasilevskiy (Tampa Bay) and Juuse Saros (Nashville) are listed first, per [NHL.com](https://www.nhl.com/news/tampa-bay-lightning-nashville-predators-game-preview-october-31-2026).
-- **Oilers at Islanders (2 p.m.):** Tristan Jarry (Edmonton) and Ilya Sorokin (New York) are listed first, per [NHL.com](https://www.nhl.com/news/edmonton-oilers-new-york-islanders-game-preview-october-31-2026).
-
-None of these teams plays on Friday, so no one in the afternoon games is on a back-to-back. The evening games, including Calgary's back-to-back at Colorado, are covered in our [Saturday slate preview](/articles/nhl-starting-goalies-saturday-oct-31-2026/). Nothing here is betting advice.

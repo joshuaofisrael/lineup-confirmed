@@ -1,4 +1,5 @@
 import { applyNightOverlays } from "../../lib/night-overlays.js";
+import { applyLegalHoldsToNights } from "../../lib/legal-holds.js";
 import nightOverlays from "./nhlNightOverlays.js";
 
 // One entry per night. Newest first. Each goalie entry: status is "confirmed", "expected" or "unconfirmed".
@@ -103,7 +104,7 @@ const nights = [
       },
       {
         matchup: "Toronto Maple Leafs at Vancouver Canucks", time: "7 p.m. ET",
-        away: { team: "Maple Leafs", goalie: "Anthony Stolarz", status: "confirmed", note: "\"Anthony Stolarz starts for Leafs tonight,\" Daily Faceoff Vancouver senior writer Jeff Paterson posted on game day. NHL.com's projected lineups had also listed Stolarz first, with Sergei Bobrovsky second.", source: { name: "Jeff Paterson (Daily Faceoff Vancouver) on X", url: "https://x.com/patersonjeff/status/2116587656394211619" } },
+        away: { team: "Maple Leafs", goalie: "Anthony Stolarz", status: "confirmed", note: "\"Anthony Stolarz starts for Leafs tonight,\" Jeff Paterson posted on game day.", source: { name: "Jeff Paterson on X", url: "https://x.com/patersonjeff/status/2116587656394211619" } },
         home: { team: "Canucks", goalie: "Leevi Meril\u00e4inen", status: "expected", note: "Listed first in goal, with Kevin Lankinen second, in NHL.com's projected lineups (Oct. 31). A projection, not an announcement; we had not seen a team or reporter confirmation at our 5:15 p.m. ET check. Thatcher Demko (hip) is injured.", source: { name: "NHL.com (Maple Leafs at Canucks projected lineups)", url: NHL_PREVIEW("toronto-maple-leafs-vancouver-canucks", "october-31-2026") } },
       },
       {
@@ -347,4 +348,4 @@ const nights = [
   },
 ];
 
-export default applyNightOverlays(nights, nightOverlays);
+export default applyLegalHoldsToNights(applyNightOverlays(nights, nightOverlays));
