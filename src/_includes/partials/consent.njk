@@ -1,0 +1,23 @@
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title" hidden>
+  <div class="wrap cookie-banner-inner">
+    <div class="cookie-copy">
+      <h2 id="cookie-title">Cookies and analytics</h2>
+      <p>We use optional analytics (Google Analytics 4{% if site.cloudflareAnalyticsToken %} and Cloudflare Web Analytics{% endif %}) only if you accept. Advertising scripts load only after accept when ads are enabled. Necessary hosting logs may still apply. Read the <a href="{{ '/privacy/' | url }}">privacy policy</a>.</p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" id="cookie-reject" class="cookie-btn cookie-btn-secondary">Reject</button>
+      <button type="button" id="cookie-accept" class="cookie-btn cookie-btn-primary">Accept</button>
+    </div>
+  </div>
+</div>
+<p id="cookie-settings" class="cookie-settings wrap" hidden>
+  <a id="cookie-withdraw" href="{{ '/privacy/#cookie-settings' | url }}">Cookie settings</a>
+</p>
+<script>
+  window.__LC_CONSENT__ = {
+    gaId: "{{ site.gaMeasurementId }}",
+    cfToken: "{{ site.cloudflareAnalyticsToken }}",
+    adsenseClient: "{{ site.adsenseClient }}"
+  };
+</script>
+<script defer src="{{ '/assets/js/consent.js' | url }}"></script>

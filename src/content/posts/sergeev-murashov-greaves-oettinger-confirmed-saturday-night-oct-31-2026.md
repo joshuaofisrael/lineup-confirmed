@@ -2,7 +2,7 @@
 seoTitle: "Saturday Night NHL Goalies: Sergeev, Murashov, Greaves, Oettinger Start"
 title: "Arsenii Sergeev Gets His Second NHL Start in Colorado, and Murashov, Greaves, Oettinger, Blackwood and Stolarz Are Set for Saturday Night"
 date: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2027-01-01
 category: NHL Starting Goalies
 summary: "Flames coach Ryan Huska says Arsenii Sergeev starts at Colorado on the second night of a back-to-back. NHL.com says Sergei Murashov starts for Pittsburgh at Montreal, Rick Bowness has named Jet Greaves for Columbus at Dallas, and reporters say Jake Oettinger, Mackenzie Blackwood and Anthony Stolarz are in net."
 tags: [Flames, Arsenii Sergeev, Avalanche, Mackenzie Blackwood, Penguins, Sergei Murashov, Blue Jackets, Jet Greaves, Stars, Jake Oettinger, Maple Leafs, Anthony Stolarz, Canucks]
@@ -43,7 +43,7 @@ sources:
     date: 2026-10-31
   - title: "Anthony Stolarz starts for Leafs tonight"
     url: https://x.com/patersonjeff/status/2116587656394211619
-    publisher: Jeff Paterson (Daily Faceoff Vancouver) on X
+    publisher: Jeff Paterson on X
     date: 2026-10-31
   - title: "Blue Jackets at Stars projected lineups"
     url: https://www.nhl.com/news/columbus-blue-jackets-dallas-stars-game-preview-october-31-2026
@@ -78,8 +78,8 @@ Seven of Saturday night's eight starters are now named. Only Vancouver's is stil
 
 ## Maple Leafs at Canucks, 7 p.m. ET
 
-**Maple Leafs: Anthony Stolarz, confirmed.** "Anthony Stolarz starts for Leafs tonight," Daily Faceoff Vancouver's [Jeff Paterson posted](https://x.com/patersonjeff/status/2116587656394211619). NHL.com had listed Stolarz first, with Sergei Bobrovsky second.
+**Maple Leafs: Anthony Stolarz, confirmed.** "Anthony Stolarz starts for Leafs tonight," [Jeff Paterson posted](https://x.com/patersonjeff/status/2116587656394211619). Per NHL.com's projected lineups, Stolarz had also been listed first, with Sergei Bobrovsky second.
 
-**Canucks: Leevi Merilainen, expected.** He is still only a projection: [NHL.com lists him first](https://www.nhl.com/news/toronto-maple-leafs-vancouver-canucks-game-preview-october-31-2026), with Kevin Lankinen second, and we had not seen a team or reporter confirmation at our 5:15 p.m. ET check.
+**Canucks: Leevi Merilainen, expected.** Per [NHL.com](https://www.nhl.com/news/toronto-maple-leafs-vancouver-canucks-game-preview-october-31-2026), Merilainen is listed first, with Kevin Lankinen second. That is a projection, not a team announcement; we had not seen a confirmation at our 5:15 p.m. ET check.
 
 Every game is on the [Oct. 31 board](/nhl/starting-goalies/2026-10-31/), along with the afternoon results in our [afternoon recap](/articles/saturday-afternoon-goalies-dipietro-annunen-jarry-shutout-oct-31-2026/). Nothing here is betting advice.

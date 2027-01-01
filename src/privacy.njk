@@ -4,16 +4,24 @@ title: Privacy policy
 summary: How Lineup Confirmed handles information.
 permalink: /privacy/
 ---
-<p>Last updated November 5, 2026.</p>
-<p>{{ site.name }} is operated by {{ site.operator }}, a Florida limited liability company. This policy describes what the site collects.</p>
+<p>Last updated January 1, 2027.</p>
+<p>{{ site.name }} is operated by {{ site.operator }}, a Florida limited liability company. This policy describes what the site collects and how optional analytics and advertising work.</p>
 <h2>What we collect</h2>
 <p>We do not require accounts and do not sell personal information. If you use the contact form, we receive the name, email address and message you submit so we can reply. The form is processed by FormSubmit, which forwards it to us by email.</p>
-<h2>Analytics</h2>
-<p>We use Cloudflare Web Analytics, which measures page views without cookies and without tracking you across sites. Our host, GitHub Pages, may log IP addresses for security and operations.</p>
+<h2>Necessary operations</h2>
+<p>Our host (GitHub Pages) and network providers may log IP addresses and basic request metadata for security and operations. Those logs are not used for advertising.</p>
+<h2 id="cookie-settings">Cookie settings and consent</h2>
+<p>Nonessential analytics and advertising scripts do <strong>not</strong> load until you Accept. Reject and Accept are equally available. You can withdraw consent any time with the persistent <a href="#cookie-settings">Cookie settings</a> control in the footer or banner. A Global Privacy Control (GPC) signal is treated as Reject. This site does not currently load a Google-certified CMP; if AdSense is enabled for visitors in the EEA/UK/CH, ads must remain non-personalized until a certified CMP is configured.</p>
 <h2 id="google-analytics">Google Analytics</h2>
-<p>We use Google Analytics 4 (measurement ID G-XLWSHPBTEY), a service of Google LLC, to understand how visitors use this site. Google Analytics may set cookies such as <code>_ga</code> and <code>_ga_*</code> and collect information such as pages viewed, referring site, device and browser type, and an approximate location derived from IP address. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use its services</a>. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out browser add-on</a>.</p>
+<p>If you Accept analytics, we load Google Analytics 4 (measurement ID {{ site.gaMeasurementId }}), a service of Google LLC. Google Analytics may set cookies such as <code>_ga</code> and <code>_ga_*</code> and collect pages viewed, referring site, device and browser type, and an approximate location derived from IP address. Page paths sent to Analytics are stripped of query strings and personal fields where we control the payload. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use its services</a>. You can also use the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out browser add-on</a>.</p>
+<h2>Cloudflare Web Analytics</h2>
+<p>If you Accept analytics, we may also load Cloudflare Web Analytics (token configured in site settings). Cloudflare describes that product as measuring page views without cookies for cross-site advertising. It still counts as optional analytics here and waits for Accept.</p>
 <h2>Advertising</h2>
-<p>We may show advertising, including Google AdSense. Google and other third-party vendors may use cookies to serve and measure ads. You can opt out of personalized ads at <a href="https://adssettings.google.com/">https://adssettings.google.com</a>. You can also opt out of some third-party vendors' use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>.</p>
+{% if site.adsenseClient %}
+<p>When advertising is enabled and you Accept, Google AdSense (client {{ site.adsenseClient }}) may load. Google and other vendors may use cookies to serve and measure ads. Personalized ads in the EEA/UK/CH require a Google-certified CMP; until one is in place, configure non-personalized ads only. Opt out of personalized ads at <a href="https://adssettings.google.com/">https://adssettings.google.com</a> and some third-party choices at <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>.</p>
+{% else %}
+<p>AdSense is configured in site settings but the client ID is currently empty, so advertising scripts are not loaded. If advertising is turned on later, it will still wait for Accept. Google and other third-party vendors may then use cookies to serve and measure ads. The same opt-out links will apply: <a href="https://adssettings.google.com/">https://adssettings.google.com</a> and <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>.</p>
+{% endif %}
 <h2>Your choices</h2>
 <p>You can ask us to delete messages you sent through the contact form. Depending on where you live, laws such as the GDPR or state privacy laws may give you further rights. The site is not directed to children under 13 and we do not knowingly collect their information.</p>
 <h2>Changes</h2>

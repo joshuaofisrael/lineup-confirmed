@@ -3,10 +3,10 @@ seoTitle: 'Penguins vs Blues starting goalies tonight: Silovs vs Hofer, Nov 19'
 title: Arturs Silovs gets the Penguins net again despite a .840 slump, and Joel Hofer
   starts for the Blues
 date: '2026-11-19T17:36:00.000Z'
-updatedAt: '2026-11-19T17:36:00.000Z'
+updatedAt: '2027-01-01T12:00:00.000Z'
 category: NHL Starting Goalies
 summary: Dan Muse confirmed Arturs Silovs starts for Pittsburgh against St. Louis
-  on Thursday, and Joel Hofer is confirmed for the Blues. Daily Faceoff says Silovs
+  on Thursday, and Joel Hofer is confirmed for the Blues. Per Daily Faceoff, Silovs
   is 0-3-1 with a .840 save percentage in his last four games.
 tags:
 - Penguins
@@ -46,13 +46,13 @@ Both starters are confirmed for Blues at Penguins tonight (7pm ET). "Dan Muse sa
 
 ## Penguins: Arturs Silovs (confirmed)
 
-[Daily Faceoff](https://www.dailyfaceoff.com/starting-goalies) lists Silovs at 5-6-1 with a 3.35 goals against average and a .873 save percentage. He has matched a career high with two shutouts in 12 games, but Daily Faceoff says he has a 4.30 GAA and .840 save percentage in his last four (0-3-1), and has allowed four or more goals in seven of his 12 games. He allowed four on 24 shots in a 5-2 loss to Anaheim last time out.
+Per [Daily Faceoff](https://www.dailyfaceoff.com/starting-goalies), Silovs is 5-6-1 with a 3.35 goals-against average and a .873 save percentage. The same board has him with two shutouts in 12 games, a 4.30 GAA and .840 save percentage over his last four (0-3-1), and four-or-more goals against in seven of 12 appearances. He allowed four goals on 24 shots in a 5-2 loss to Anaheim in his previous start.
 
 Pittsburgh has not played since Saturday's 4-1 loss to Ottawa.
 
 ## Blues: Joel Hofer (confirmed)
 
-"Joel Hofer (STL) will start Thursday @ PIT," [Daily Faceoff Fantasy posted](https://x.com/DFOFantasy/status/2123463276604637623), citing Lou Korac. Hofer is 8-6-1 with a 2.27 GAA, a .921 save percentage and two shutouts, according to Daily Faceoff. He allowed four goals on 28 shots in a 4-1 loss to Florida last time, after a six-game stretch with a 1.82 GAA and .938 save percentage.
+"Joel Hofer (STL) will start Thursday @ PIT," [Daily Faceoff Fantasy posted](https://x.com/DFOFantasy/status/2123463276604637623), citing Lou Korac. Per Daily Faceoff, Hofer is 8-6-1 with a 2.27 GAA, a .921 save percentage and two shutouts; he allowed four goals on 28 shots in a 4-1 loss to Florida last time after a six-game stretch at 1.82 GAA and .938 save percentage.
 
 St. Louis comes in off an 8-6 win over Anaheim.
 

@@ -1,4 +1,4 @@
-<p class="board-meta">Games on {{ night.label }}. Last checked <time datetime="{{ night.updated }}">{{ night.updated | replace("T"," ") | replace(":00Z"," UTC") }}</time>. Statuses: <strong>Confirmed</strong> = team, league or on-site reporter says he starts. <strong>Expected</strong> = credible projection, not official. <strong>Unconfirmed</strong> = no reliable word yet.</p>
+<p class="board-meta">Games on {{ night.label }}. Last checked <time datetime="{{ night.updated }}">{{ night.updated | replace("T"," ") | replace(":00Z"," UTC") }}</time>. Statuses: <strong>Confirmed</strong> = team, league or on-site reporter says he starts. <strong>Reported</strong> = a secondary report of an announcement. <strong>Projected</strong> / <strong>Expected</strong> = a projected starter restated as a fact with attribution and a link (for example per NHL.com or per Daily Faceoff), not yet official. <strong>Unconfirmed</strong> = no reliable word yet. We restate facts in our own layout; we do not paste another outlet’s table or distinctive analysis.</p>
 <div class="goalie-board">
 {% for g in night.games %}
   <section class="game-card" aria-label="{{ g.matchup }}">

@@ -3,3 +3,5 @@ _site/
 _site-preview/
 _site-invalid/
 .DS_Store
+consent-test-results.json
+a11y-scan-results.json

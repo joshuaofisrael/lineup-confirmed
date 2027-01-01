@@ -3,7 +3,7 @@ seoTitle: 'Jets vs Islanders starting goalies tonight: Daws vs Varlamov, Nov 19'
 title: Nico Daws is in the Jets' starter's net for tonight, and Semyon Varlamov looks
   set to start for the Islanders
 date: '2026-11-19T17:30:00.000Z'
-updatedAt: '2026-11-19T17:30:00.000Z'
+updatedAt: '2027-01-01T12:00:00.000Z'
 category: NHL Starting Goalies
 summary: Nico Daws took the starter's net at Winnipeg's morning skate and is expected
   to face the New York Islanders on Thursday, 7pm ET. Semyon Varlamov was in the Islanders'
@@ -44,14 +44,14 @@ The Islanders play at the Jets at 7pm ET (6pm local). Both starters are listed a
 
 ## Jets: Nico Daws (likely)
 
-[Daily Faceoff](https://www.dailyfaceoff.com/starting-goalies) lists Daws as Winnipeg's likely starter, citing Mitchell Clinton. It says Daws has a 2.32 goals against average and a .913 save percentage in four appearances for the Jets (2-1-0) since his trade from New Jersey, and stopped 12 of 13 shots in relief in last week's shootout win over Chicago. His season numbers are 4-3-0 with a .892 save percentage. We covered his [first Jets start](DAWS1) in October.
+Per [Daily Faceoff](https://www.dailyfaceoff.com/starting-goalies), citing Mitchell Clinton, Daws is Winnipeg's likely starter. The board has him at a 2.32 goals against average and a .913 save percentage in four appearances for the Jets (2-1-0) since his trade from New Jersey, and stopped 12 of 13 shots in relief in last week's shootout win over Chicago. His season numbers are 4-3-0 with a .892 save percentage. We covered his [first Jets start](DAWS1) in October.
 
 ## Islanders: Semyon Varlamov (likely)
 
-Daily Faceoff, citing Andrew Gross, says Varlamov was in the starter's crease at the Islanders' morning skate. The 38-year-old is 2-2-2 this season with a 2.60 goals against average and a .898 save percentage, and made 26 saves on 28 shots in his last outing, a 6-2 win over Anaheim.
+Per Daily Faceoff, citing Andrew Gross, Varlamov was in the starter's crease at the Islanders' morning skate. The 38-year-old is 2-2-2 this season with a 2.60 goals against average and a .898 save percentage, and made 26 saves on 28 shots in his last outing, a 6-2 win over Anaheim.
 
 ## Form
 
-Winnipeg's six-game winning streak ended on Tuesday in a 2-1 loss to Ottawa. The Islanders are 3-0-0 in their past three games and have outscored opponents 16-5 in that run, according to Daily Faceoff.
+Winnipeg's six-game winning streak ended on Tuesday in a 2-1 loss to Ottawa. The Islanders are 3-0-0 in their past three games and have outscored opponents 16-5 in that run, per Daily Faceoff.
 
 We report goalie news only, not betting or fantasy advice. All of tonight's starters are on our [NHL starting goalies page](/nhl/starting-goalies/).
