@@ -1,20 +1,21 @@
-# Legal hold archive (reversible)
+# Legal hold archive (historical + narrow holds)
 
-These files preserve pre-hold copies of Daily Faceoff-derived text and other third-party copied lineup/projection outputs. They are **not** published by the Eleventy build.
+Owner policy update **1 January 2027**: public facts (projected/confirmed starters, confirmations, line combinations as facts, injuries) stay publishable when restated in our own layout and words with attribution and a link. The Dec 2026 hold that blanked those facts was reversed on branch `legal-gate-2027-01`.
 
-## Flags
+This folder keeps evidence of the earlier hold and any material that remains withheld as clearly owned/protected.
+
+## Active flags
 
 | Flag | Default | Effect |
 | --- | --- | --- |
-| `LEGAL_HOLD_DAILY_FACEOFF` | on (`true` unless set to `false`) | Withholds Daily Faceoff board/stats republication |
-| `LEGAL_HOLD_COPIED_PROJECTIONS` | on | Withholds third-party projected-lineup copies (including NHL.com projected lineups used as the sole “expected” source) |
-| `LEGAL_HOLD_THIRD_PARTY_MARKS` | on | Documents that team/league logos and player photos stay unused without written rights |
-
-To release a hold after written rights review, set the matching env var to `false` and restore content from this folder as needed.
+| `LEGAL_HOLD_THIRD_PARTY_MARKS` | on | Team/league logos and player photos unused without written rights |
+| `LEGAL_HOLD_VERBATIM_COPY` | on | Word-for-word blurbs, distinctive analysis, or terms-prohibited datasets (cite clause) |
+| `LEGAL_HOLD_DAILY_FACEOFF` | **off** | Legacy; does not withhold factual DF-attributed starter facts |
+| `LEGAL_HOLD_COPIED_PROJECTIONS` | **off** | Legacy; does not withhold factual projected-lineup rows |
 
 ## Contents
 
-- `posts/` — original Markdown for held or rebuilt articles
-- `nhlNights.js` — board data snapshot before projection holds were applied at build time
+- `posts/` — snapshots from the Dec 2026 hold (restored to `src/content/posts/` under the facts policy; kept here as evidence)
+- `nhlNights.js` — board snapshot from that hold window
 
-Do not delete this folder as part of ordinary cleanup; it is evidence for the legal gate.
+Do not delete this folder as ordinary cleanup; it is evidence for the legal gate.

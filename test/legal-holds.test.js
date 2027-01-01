@@ -3,57 +3,26 @@ import test from "node:test";
 import {
   applyLegalHoldsToNights,
   getLegalHolds,
-  isCopiedProjectionSource,
-  isDailyFaceoffSource,
+  isFactualLineupSide,
+  looksLikeVerbatimExtract,
 } from "../lib/legal-holds.js";
 
-test("legal hold flags default on and can be released", () => {
-  assert.equal(getLegalHolds({}).dailyFaceoff, true);
-  assert.equal(getLegalHolds({ LEGAL_HOLD_DAILY_FACEOFF: "false" }).dailyFaceoff, false);
-  assert.equal(getLegalHolds({ LEGAL_HOLD_COPIED_PROJECTIONS: "0" }).copiedProjections, false);
+test("facts policy: projection holds default off; marks/verbatim default on", () => {
+  const holds = getLegalHolds({});
+  assert.equal(holds.dailyFaceoff, false);
+  assert.equal(holds.copiedProjections, false);
+  assert.equal(holds.thirdPartyMarks, true);
+  assert.equal(holds.verbatimCopy, true);
+  assert.equal(getLegalHolds({ LEGAL_HOLD_DAILY_FACEOFF: "true" }).dailyFaceoff, true);
 });
 
-test("Daily Faceoff.com URLs are held; reporter X confirmations are not", () => {
-  assert.equal(
-    isDailyFaceoffSource({ name: "Daily Faceoff", url: "https://www.dailyfaceoff.com/starting-goalies" }),
-    true,
-  );
-  assert.equal(
-    isDailyFaceoffSource({
-      name: "Jeff Paterson (Daily Faceoff Vancouver) on X",
-      url: "https://x.com/patersonjeff/status/1",
-    }),
-    false,
-  );
-  assert.equal(
-    isDailyFaceoffSource(
-      { name: "Daily Faceoff board", url: "https://example.com" },
-      "Projected starter on Daily Faceoff's Dec. 31 board.",
-    ),
-    true,
-  );
+test("factual starter sides are recognized", () => {
+  assert.equal(isFactualLineupSide({ status: "expected", goalie: "Alice" }), true);
+  assert.equal(isFactualLineupSide({ status: "confirmed" }), true);
+  assert.equal(isFactualLineupSide({ status: "mystery" }), false);
 });
 
-test("expected NHL.com projected lineups are treated as copied projections", () => {
-  assert.equal(
-    isCopiedProjectionSource(
-      { name: "NHL.com (projected lineups)", url: "https://www.nhl.com/news/example-game-preview" },
-      "Listed first in goal in NHL.com's projected lineups (Nov. 2).",
-      "expected",
-    ),
-    true,
-  );
-  assert.equal(
-    isCopiedProjectionSource(
-      { name: "NHL.com GameCenter", url: "https://www.nhl.com/gamecenter/x" },
-      "Started, per the NHL.com box score.",
-      "confirmed",
-    ),
-    false,
-  );
-});
-
-test("applyLegalHoldsToNights withholds copied expected projections", () => {
+test("applyLegalHoldsToNights leaves factual projections in place by default", () => {
   const nights = [
     {
       date: "2026-11-02",
@@ -65,7 +34,7 @@ test("applyLegalHoldsToNights withholds copied expected projections", () => {
             team: "A",
             goalie: "Alice",
             status: "expected",
-            note: "Listed first in goal in NHL.com's projected lineups.",
+            note: "Per NHL.com projected lineups, Alice is listed first.",
             source: { name: "NHL.com (projected lineups)", url: "https://www.nhl.com/news/a" },
           },
           home: {
@@ -79,13 +48,15 @@ test("applyLegalHoldsToNights withholds copied expected projections", () => {
       ],
     },
   ];
-  const held = applyLegalHoldsToNights(nights, {
-    dailyFaceoff: true,
-    copiedProjections: true,
-    thirdPartyMarks: true,
-  });
-  assert.equal(held[0].games[0].away.status, "unconfirmed");
-  assert.equal(held[0].games[0].away.goalie, "Not announced");
-  assert.match(held[0].games[0].away.note, /LEGAL_HOLD_COPIED_PROJECTIONS/);
-  assert.equal(held[0].games[0].home.goalie, "Bob");
+  const out = applyLegalHoldsToNights(nights, getLegalHolds({}));
+  assert.equal(out[0].games[0].away.goalie, "Alice");
+  assert.equal(out[0].games[0].away.status, "expected");
+  assert.equal(out[0].games[0].home.goalie, "Bob");
+});
+
+test("verbatim extract heuristic catches long pasted snippets", () => {
+  const src =
+    "The veteran netminder somehow rediscovered his butterfly timing after months of mechanical tinkering that left scouts puzzled.";
+  assert.equal(looksLikeVerbatimExtract(`Desk note: ${src} More facts.`, src), true);
+  assert.equal(looksLikeVerbatimExtract("Per Daily Faceoff, Alice starts tonight.", src), false);
 });

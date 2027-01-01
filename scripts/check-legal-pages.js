@@ -43,6 +43,15 @@ for (const urlPath of required) {
   if (urlPath === "/image-policy/" && !/logos|player photos|LEGAL_HOLD_THIRD_PARTY_MARKS/i.test(html)) {
     notes.push("image-policy missing third-party marks hold language");
   }
+  if (urlPath === "/corrections/" && !/takedown/i.test(html)) {
+    notes.push("corrections missing takedown request language");
+  }
+  if (urlPath === "/contact/" && !/takedown/i.test(html)) {
+    notes.push("contact missing takedown request language");
+  }
+  if (urlPath === "/sources-ethics/" && !/restate/i.test(html)) {
+    notes.push("sources-ethics missing restate-rather-than-copy guidance");
+  }
 }
 
 if (missing.length) {

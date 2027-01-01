@@ -2,7 +2,7 @@
 seoTitle: "Saturday Night NHL Goalies: Sergeev, Murashov, Greaves, Oettinger Start"
 title: "Arsenii Sergeev Gets His Second NHL Start in Colorado, and Murashov, Greaves, Oettinger, Blackwood and Stolarz Are Set for Saturday Night"
 date: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2027-01-01
 category: NHL Starting Goalies
 summary: "Flames coach Ryan Huska says Arsenii Sergeev starts at Colorado on the second night of a back-to-back. NHL.com says Sergei Murashov starts for Pittsburgh at Montreal, Rick Bowness has named Jet Greaves for Columbus at Dallas, and reporters say Jake Oettinger, Mackenzie Blackwood and Anthony Stolarz are in net."
 tags: [Flames, Arsenii Sergeev, Avalanche, Mackenzie Blackwood, Penguins, Sergei Murashov, Blue Jackets, Jet Greaves, Stars, Jake Oettinger, Maple Leafs, Anthony Stolarz, Canucks]
@@ -78,8 +78,8 @@ Seven of Saturday night's eight starters are now named. Only Vancouver's is stil
 
 ## Maple Leafs at Canucks, 7 p.m. ET
 
-**Maple Leafs: Anthony Stolarz, confirmed.** "Anthony Stolarz starts for Leafs tonight," [Jeff Paterson posted](https://x.com/patersonjeff/status/2116587656394211619).
+**Maple Leafs: Anthony Stolarz, confirmed.** "Anthony Stolarz starts for Leafs tonight," [Jeff Paterson posted](https://x.com/patersonjeff/status/2116587656394211619). Per NHL.com's projected lineups, Stolarz had also been listed first, with Sergei Bobrovsky second.
 
-**Canucks: Leevi Merilainen, unconfirmed on this page.** A prior note here tracked an NHL.com projected lineup. Copied third-party projections are withheld (`LEGAL_HOLD_COPIED_PROJECTIONS`) until written rights are on file. At the 5:15 p.m. ET check on 31 Oct 2026 we had not seen a team or on-site reporter confirmation for Vancouver.
+**Canucks: Leevi Merilainen, expected.** Per [NHL.com](https://www.nhl.com/news/toronto-maple-leafs-vancouver-canucks-game-preview-october-31-2026), Merilainen is listed first, with Kevin Lankinen second. That is a projection, not a team announcement; we had not seen a confirmation at our 5:15 p.m. ET check.
 
 Every game is on the [Oct. 31 board](/nhl/starting-goalies/2026-10-31/), along with the afternoon results in our [afternoon recap](/articles/saturday-afternoon-goalies-dipietro-annunen-jarry-shutout-oct-31-2026/). Nothing here is betting advice.
